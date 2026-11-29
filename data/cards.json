@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-11-28. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-11-29. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -862,7 +862,32 @@
         "capitalone.com (Venture Business vs Venture X Business, Nov 2026)",
         "capitalone.com (Business credit cards with annual fees, Nov 2026)"
       ]
+    },
+    {
+      "annual_fee": "$375",
+      "best_for": [
+        "business",
+        "small business",
+        "advertising",
+        "software",
+        "gas",
+        "restaurants",
+        "transit",
+        "travel rewards",
+        "transfer partners"
+      ],
+      "id": "amex-business-gold",
+      "issuer": "American Express",
+      "last_verified": "2026-11-29",
+      "name": "American Express Business Gold Card",
+      "note": "Amex's mid-tier business card and the catalog's first card that picks its own bonus categories: it earns 4x Membership Rewards points on the business's top two spending categories each billing cycle, chosen automatically from six eligible categories (U.S. advertising, electronics/software and cloud services, U.S. gas stations, U.S. restaurants, transit, and monthly wireless charges), on the first $150,000 in combined purchases each calendar year, then 1x. It also earns 3x on flights and prepaid hotels booked through Amex Travel, and comes with $240 a year in flexible business credits ($20 a month toward eligible shipping, food delivery, or office-supply purchases). The honest catch: the $375 fee only pays off if the business concentrates real spend in two of those six categories — a business with spread-out spending earns more from a flat 2x card like the Capital One Venture Business ($95) also in this catalog. No foreign transaction fees. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "4x Membership Rewards points on the top two eligible categories where the business spends the most each billing cycle, from six categories (U.S. advertising, electronics/software and cloud, U.S. gas stations, U.S. restaurants, transit, monthly wireless charges), on the first $150,000 in combined purchases per calendar year, then 1x. 3x points on flights and prepaid hotels booked on amextravel.com or the Amex Travel App. 1x on all other eligible purchases. $240/year in flexible business credits ($20/month for eligible shipping, food delivery, or office-supply purchases). Points transfer to 20+ airline and hotel partners. No foreign transaction fees.",
+      "sources": [
+        "americanexpress.com (Business Gold Card page, Nov 2026)",
+        "nerdwallet.com (AmEx Business Gold: 2026 Review, Nov 2026)",
+        "thepointsguy.com (American Express Business Gold Card, Nov 2026)"
+      ]
     }
   ],
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
