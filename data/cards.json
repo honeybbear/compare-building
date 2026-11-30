@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-11-29. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-11-30. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -887,7 +887,27 @@
         "nerdwallet.com (AmEx Business Gold: 2026 Review, Nov 2026)",
         "thepointsguy.com (American Express Business Gold Card, Nov 2026)"
       ]
+    },
+    {
+      "annual_fee": "$650",
+      "best_for": [
+        "airline",
+        "companion certificate",
+        "delta",
+        "elite status",
+        "lounge access"
+      ],
+      "id": "delta-skymiles-reserve-amex",
+      "issuer": "American Express",
+      "last_verified": "2026-11-30",
+      "name": "Delta SkyMiles Reserve American Express Card",
+      "note": "The top-tier Delta co-brand, completing the Gold ($150) / Platinum ($350) / Reserve trio in the catalog. The $650 fee only makes sense for a Delta loyalist who actually uses the lounge: 15 Sky Club visits per Medallion Year (unlimited after $75,000 in annual card spend), plus Centurion Lounge access when flying Delta. The companion certificate is the other big lever \u2014 after each renewal it covers a companion's round-trip in Delta First, Comfort, or Main (U.S., Mexico, Caribbean, Central America; companion pays taxes and fees), so one first-class companion trip can cover the fee, but no certificate arrives in year one and it is not valid on award travel or Basic Economy. Up to $560 a year in credits, all enrollment-gated and use-it-or-lose-it: $240 Resy ($20/month), $120 rideshare, $200 Delta Stays. $2,500 MQD Headstart each year plus 1 MQD per $10 spent \u2014 half the spend the Platinum needs to chase status. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "3x miles on Delta purchases; 1x elsewhere. 15 Delta Sky Club visits per Medallion Year when flying Delta (unlimited after $75,000 in annual card spend); complimentary Centurion Lounge and Escape Lounge access on same-day Delta flights. Annual companion certificate after renewal (round-trip Delta First, Comfort, or Main; companion pays taxes and fees). $2,500 MQD Headstart each year; 1 MQD per $10 spent. First and second checked bags free on domestic Delta flights (first bag free worldwide); Zone 5 priority boarding; upgrade priority within Medallion tier. 15% off Delta award flights (TakeOff 15); Global Entry ($120) or TSA PreCheck (up to $85) credit every 4 years; Hertz President's Circle status; 4 one-time Sky Club guest passes per Medallion Year; 20% back on Delta inflight purchases.",
+      "sources": [
+        "americanexpress.com (Delta SkyMiles Reserve Card page, Nov 2026)",
+        "nerdwallet.com (Is the AmEx Delta Reserve Credit Card Worth It?, updated 2026-10-29)"
+      ]
     }
   ],
-  "last_verified": "2026-11-29"
+  "last_verified": "2026-11-30"
 }
