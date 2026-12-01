@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-11-30. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-12-01. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -907,7 +907,26 @@
         "americanexpress.com (Delta SkyMiles Reserve Card page, Nov 2026)",
         "nerdwallet.com (Is the AmEx Delta Reserve Credit Card Worth It?, updated 2026-10-29)"
       ]
+    },
+    {
+      "annual_fee": "$350",
+      "best_for": [
+        "airline",
+        "checked bags",
+        "elite status",
+        "united"
+      ],
+      "id": "united-quest-card",
+      "issuer": "Chase",
+      "last_verified": "2026-12-01",
+      "name": "United Quest Card",
+      "note": "The mid-tier United co-brand, slotting between the Explorer ($150) and the Club ($695) -- completing the United trio in the catalog. The $350 fee is mostly offset by the automatic $200 annual United TravelBank cash; the rest of the value is two free checked bags (first and second) for the cardholder and a companion, a 10,000-mile award flight credit each anniversary year, and a real head start toward Premier status (1 PQP per $20 spent, up to 18,000 PQPs a year). No lounge access -- that is the Club's job. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "4x miles on United purchases; 2x on other travel, dining, and select streaming; 1x elsewhere. $200 annual United TravelBank cash. Two free checked bags (first and second) for the cardholder and one companion on the same reservation; priority boarding. 10,000-mile award flight credit each anniversary year (a second after $20,000 annual spend). Up to $120 credit for TSA PreCheck, Global Entry, or NEXUS; 25% back on United in-flight purchases.",
+      "sources": [
+        "nerdwallet.com (United Quest Card Delivers for United Flyers, Dec 2026)",
+        "thepointsguy.com (United credit cards compared, Nov 2026)"
+      ]
     }
   ],
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-01"
 }
