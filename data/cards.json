@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-12-01. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-12-02. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -757,6 +757,24 @@
       ]
     },
     {
+      "annual_fee": "$149",
+      "best_for": [
+        "airline",
+        "southwest",
+        "checked bags",
+        "anniversary points"
+      ],
+      "id": "southwest-rapid-rewards-premier",
+      "issuer": "Chase",
+      "last_verified": "2026-12-02",
+      "name": "Southwest Rapid Rewards Premier Credit Card",
+      "note": "The mid-tier Southwest co-brand, completing the Southwest trio in the catalog (Plus $99, Premier $149, Priority $229). The $149 fee sits between the Plus and Priority: it doubles the Plus anniversary points to 6,000 a year, adds a 15% flight discount promo code each anniversary year and a complimentary Preferred seat within 48 hours of departure (when available), and keeps the free first checked bag for the cardholder and up to eight companions. The earn is 3x on Southwest purchases and 2x on the first $8,000 in combined grocery and restaurant purchases per year. Southwest announced further Rapid Rewards changes effective December 2, 2026 — verify current terms on the issuer's site before applying. Intro offers omitted as they change often.",
+      "rewards_summary": "3x points on Southwest Airlines purchases; 2x points on the first $8,000 in combined grocery-store and restaurant purchases per anniversary year; 1x elsewhere. 6,000 anniversary points each year plus a 15% flight discount promo code each anniversary year (excludes Basic fare). Free first checked bag for the cardholder and up to eight companions on the same reservation; Group 5 boarding; complimentary Preferred seat within 48 hours of departure when available. 25% back on inflight purchases. No foreign transaction fees. 19.49%-27.99% variable APR.",
+      "sources": [
+        "creditcards.chase.com (Southwest Rapid Rewards Premier, issuer page)"
+      ]
+    },
+    {
       "annual_fee": "$150",
       "best_for": [
         "hotel",
@@ -928,5 +946,5 @@
       ]
     }
   ],
-  "last_verified": "2026-12-01"
+  "last_verified": "2026-12-02"
 }
