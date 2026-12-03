@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-12-02. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-12-03. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -944,7 +944,27 @@
         "nerdwallet.com (United Quest Card Delivers for United Flyers, Dec 2026)",
         "thepointsguy.com (United credit cards compared, Nov 2026)"
       ]
+    },
+    {
+      "annual_fee": "$95",
+      "best_for": [
+        "hotel",
+        "marriott",
+        "free night",
+        "elite status",
+        "travel rewards"
+      ],
+      "id": "marriott-bonvoy-boundless",
+      "issuer": "Chase",
+      "last_verified": "2026-12-03",
+      "name": "Marriott Bonvoy Boundless Card",
+      "note": "The catalog's first Marriott card, completing the hotel co-brand set alongside Hilton and IHG. The $95 fee is built around one thing: a Free Night Award every anniversary year, good for a one-night stay at a property up to 35,000 points -- one mid-tier Marriott night can cover the fee on its own. It also earns 6x points at Marriott Bonvoy hotels (up to 17x total counting the 10x member earn and 1x Silver Elite bonus), comes with automatic Silver Elite status and 15 Elite Night Credits a year, and a path to Gold Elite at $35,000 in annual spend. The honest catch: the 3x on gas, groceries, and dining only applies to the first $6,000 in combined purchases each year, then drops to 2x, so heavy everyday spenders earn more from a flat 2x card. No foreign transaction fees. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "6x points at hotels participating in Marriott Bonvoy (up to 17x total with member earn and Silver Elite bonus). 3x points on the first $6,000 in combined purchases each year at gas stations, grocery stores, and dining, then 2x; 2x on all other purchases. Free Night Award every year after account anniversary (up to 35,000 points). Automatic Silver Elite Status; 15 Elite Night Credits each calendar year plus 1 per $5,000 spent; Gold Elite Status at $35,000 annual spend. No foreign transaction fees.",
+      "sources": [
+        "creditcards.chase.com (Marriott Bonvoy Boundless Card page, Dec 2026)",
+        "nerdwallet.com (Best Marriott Bonvoy Credit Cards of December 2026, updated 2026-11-02)"
+      ]
     }
   ],
-  "last_verified": "2026-12-02"
+  "last_verified": "2026-12-03"
 }
