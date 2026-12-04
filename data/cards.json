@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-12-03. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-12-04. Card terms change — always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -495,20 +495,6 @@
       "last_verified": "2026-11-09"
     },
     {
-      "annual_fee": "$95",
-      "best_for": [
-        "hotel stays",
-        "travel",
-        "points"
-      ],
-      "id": "marriott-bonvoy-boundless",
-      "issuer": "Chase",
-      "name": "Marriott Bonvoy Boundless Credit Card",
-      "note": "First hotel co-brand card in the catalog. $95 annual fee, not waived the first year. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "6x points at Marriott Bonvoy hotels; 3x on the first $6,000 in combined annual spending at grocery stores, gas stations, and dining; 2x on all other purchases. Anniversary Free Night Award for a one-night stay at a property with a redemption level up to 35,000 points; automatic Marriott Bonvoy Silver Elite status and 15 Elite Night Credits each year; no foreign transaction fee.",
-      "last_verified": "2026-11-10"
-    },
-    {
       "annual_fee": "$0",
       "best_for": [
         "hotel stays",
@@ -964,7 +950,27 @@
         "creditcards.chase.com (Marriott Bonvoy Boundless Card page, Dec 2026)",
         "nerdwallet.com (Best Marriott Bonvoy Credit Cards of December 2026, updated 2026-11-02)"
       ]
+    },
+    {
+      "annual_fee": "$150",
+      "best_for": [
+        "travel",
+        "transit",
+        "dining",
+        "CLEAR",
+        "beginner travel rewards"
+      ],
+      "id": "amex-green",
+      "issuer": "American Express",
+      "last_verified": "2026-12-04",
+      "name": "American Express Green Card",
+      "note": "Completes the Amex charge-card trio alongside Gold and Platinum -- and it is the cheapest way into it. The $150 fee is built around one credit: up to $209 a year in statement credits toward a CLEAR Plus membership (enrollment required; the membership itself costs $219, so you pay the $10 difference). The real draw is the earning: 3x Membership Rewards points on travel, transit, and restaurants worldwide -- one of the widest 3x nets of any card, covering flights, hotels, rideshares, subways, and takeout. The honest catch: it is a charge card, so the balance is due in full each month (Pay Over Time is available on eligible charges), and outside the 3x categories it earns just 1x. The old $100 LoungeBuddy credit ended Jan 13, 2025, so do not count it. No foreign transaction fees. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "3x Membership Rewards points on travel, transit, and restaurants worldwide; 1x on all other purchases. Up to $209 per calendar year in statement credits toward a CLEAR Plus membership (enrollment required). No foreign transaction fees. Charge card -- balance due in full each month (Pay Over Time available on eligible charges).",
+      "sources": [
+        "americanexpress.com (American Express Green Card page, Dec 2026)",
+        "thepointsguy.com (Amex Green Card guides, 2026)"
+      ]
     }
   ],
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-04"
 }

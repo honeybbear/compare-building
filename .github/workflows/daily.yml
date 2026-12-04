@@ -27,6 +27,25 @@ jobs:
       - name: Build briefs
         run: python3 brief.py
 
+      - name: Validate catalogs
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+          from collections import Counter
+          bad = False
+          for path, key in [("data/cards.json", "cards"), ("data/brokers.json", "brokers")]:
+              try:
+                  items = json.load(open(path))[key]
+              except Exception as e:
+                  print(f"FAIL {path}: {e}"); bad = True; continue
+              dupes = [i for i, n in Counter(x["id"] for x in items).items() if n > 1]
+              if dupes:
+                  print(f"FAIL {path}: duplicate ids {dupes}"); bad = True
+              else:
+                  print(f"OK {path}: {len(items)} unique ids")
+          sys.exit(1 if bad else 0)
+          EOF
+
       - name: Record health
         run: |
           python3 - <<'EOF'
