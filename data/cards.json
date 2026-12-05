@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-12-04. Card terms change — always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-12-05. Card terms change — always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -970,7 +970,45 @@
         "americanexpress.com (American Express Green Card page, Dec 2026)",
         "thepointsguy.com (Amex Green Card guides, 2026)"
       ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "amazon",
+        "cash back",
+        "no annual fee",
+        "whole foods"
+      ],
+      "id": "amazon-prime-visa",
+      "issuer": "Chase",
+      "last_verified": "2026-12-05",
+      "name": "Amazon Prime Visa",
+      "note": "Requires an eligible Amazon Prime membership ($139/year) to qualify and to earn the 5% rate; without Prime the card is not available. No annual card fee, but the Prime membership itself is the real cost -- you need about $2,780/year in 5% spending to cover it from cash back alone. Also earns 10% back or more on a rotating selection of Amazon items. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "Unlimited 5% back at Amazon.com, Amazon Fresh, Whole Foods Market, Audible.com, and on Chase Travel purchases with an eligible Prime membership; unlimited 2% back at gas stations, restaurants, and on local transit and commuting (including rideshare); 1% back on all other purchases. No foreign transaction fees.",
+      "sources": [
+        "creditcards.chase.com (Prime Visa page, Dec 2026)",
+        "nerdwallet.com (Best Credit Cards to Use at Amazon, Oct 2026)",
+        "thepointsguy.com (Prime Visa review, 2026)"
+      ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "amazon",
+        "cash back",
+        "no annual fee"
+      ],
+      "id": "amazon-visa",
+      "issuer": "Chase",
+      "last_verified": "2026-12-05",
+      "name": "Amazon Visa",
+      "note": "The no-Prime sibling of the Prime Visa: same issuer, same 2%/1% structure, but 3% back at Amazon and Whole Foods instead of 5%. The right pick if you shop Amazon regularly but do not pay for Prime. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "Unlimited 3% back at Amazon.com, Amazon Fresh, Whole Foods Market, Audible.com, and on Chase Travel purchases; unlimited 2% back at gas stations, restaurants, and on local transit and commuting (including rideshare); 1% back on all other purchases. No foreign transaction fees.",
+      "sources": [
+        "creditcards.chase.com (Amazon Visa page, Dec 2026)",
+        "nerdwallet.com (Best Credit Cards to Use at Amazon, Oct 2026)"
+      ]
     }
   ],
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-05"
 }
