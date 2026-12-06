@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-12-05. Card terms change — always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-12-06. Card terms change — always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -981,7 +981,7 @@
       ],
       "id": "amazon-prime-visa",
       "issuer": "Chase",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "name": "Amazon Prime Visa",
       "note": "Requires an eligible Amazon Prime membership ($139/year) to qualify and to earn the 5% rate; without Prime the card is not available. No annual card fee, but the Prime membership itself is the real cost -- you need about $2,780/year in 5% spending to cover it from cash back alone. Also earns 10% back or more on a rotating selection of Amazon items. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "Unlimited 5% back at Amazon.com, Amazon Fresh, Whole Foods Market, Audible.com, and on Chase Travel purchases with an eligible Prime membership; unlimited 2% back at gas stations, restaurants, and on local transit and commuting (including rideshare); 1% back on all other purchases. No foreign transaction fees.",
@@ -1008,7 +1008,25 @@
         "creditcards.chase.com (Amazon Visa page, Dec 2026)",
         "nerdwallet.com (Best Credit Cards to Use at Amazon, Oct 2026)"
       ]
+    },
+    {
+      "annual_fee": "$895",
+      "best_for": [
+        "business",
+        "travel",
+        "lounge access",
+        "points"
+      ],
+      "id": "amex-business-platinum",
+      "issuer": "American Express",
+      "last_verified": "2026-12-06",
+      "name": "American Express Business Platinum Card",
+      "note": "Annual fee recently rose to $895 (was $695). Premium business travel card — only worth it if the lounge access and Amex Travel credits offset the fee. Verify current terms on the issuer's site before applying.",
+      "rewards_summary": "5X Membership Rewards points on flights and prepaid hotels booked on AmexTravel.com; 35% points back when using Pay with Points for flights with a selected qualifying airline (up to 1,000,000 points back per year); no foreign transaction fees; access to 1,550+ airport lounges worldwide including Centurion Lounges; no preset spending limit.",
+      "sources": [
+        "americanexpress.com (Business Platinum Card page, Dec 2026)"
+      ]
     }
   ],
-  "last_verified": "2026-12-05"
+  "last_verified": "2026-12-06"
 }
