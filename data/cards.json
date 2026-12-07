@@ -1,5 +1,5 @@
 {
-  "_note": "Public facts only, last verified 2026-12-06. Card terms change — always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
+  "_note": "Public facts only, last verified 2026-12-06. Card terms change \u2014 always verify current terms on the issuer's official site before applying. Fields marked 'unverified' need a fresh check.",
   "cards": [
     {
       "annual_fee": "$95",
@@ -263,7 +263,7 @@
       "issuer": "Chase",
       "last_verified": "2026-11-04",
       "name": "Chase Ink Business Preferred",
-      "note": "Business card — eligibility is a business of any size, including sole proprietors. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "Business card \u2014 eligibility is a business of any size, including sole proprietors. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "3x Ultimate Rewards points per $1 on the first $150,000 in combined purchases each account anniversary year across travel, shipping purchases, internet, cable and phone services, and advertising purchases made with social media sites and search engines; 1x point per $1 on all other purchases. Points transfer to Chase airline and hotel partners. No foreign transaction fees."
     },
     {
@@ -278,7 +278,7 @@
       "issuer": "Chase",
       "last_verified": "2026-11-05",
       "name": "Chase Ink Business Unlimited",
-      "note": "Business card — eligibility is a business of any size, including sole proprietors. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "Business card \u2014 eligibility is a business of any size, including sole proprietors. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "Unlimited 1.5% cash back on every purchase made for your business, with no categories to track and no caps; 5% cash back on Lyft rides through September 30, 2027. Rewards are Chase Ultimate Rewards points worth 1 cent each as cash back, and can be combined with other Chase cards. 3% foreign transaction fee."
     },
     {
@@ -387,10 +387,10 @@
       ],
       "id": "bank-of-america-premium-rewards",
       "issuer": "Bank of America",
+      "last_verified": "2026-10-29",
       "name": "Bank of America Premium Rewards",
       "note": "Mid-tier travel card: 2 points per $1 on travel and dining, 1.5 points per $1 on all other purchases, no foreign transaction fees, up to $100 annual airline incidental statement credit. Intro bonus omitted as it changes often. Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "2 points per $1 on travel and dining; 1.5 points per $1 on all other purchases, unlimited.",
-      "last_verified": "2026-10-29"
+      "rewards_summary": "2 points per $1 on travel and dining; 1.5 points per $1 on all other purchases, unlimited."
     },
     {
       "annual_fee": "$0",
@@ -402,10 +402,10 @@
       ],
       "id": "discover-it-miles",
       "issuer": "Discover",
+      "last_verified": "2026-10-30",
       "name": "Discover it Miles",
       "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Unlimited 1.5 miles per $1 on every purchase; miles redeem at a fixed 1 cent each toward travel purchases or as cash back; no foreign transaction fees.",
-      "last_verified": "2026-10-30"
+      "rewards_summary": "Unlimited 1.5 miles per $1 on every purchase; miles redeem at a fixed 1 cent each toward travel purchases or as cash back; no foreign transaction fees."
     },
     {
       "annual_fee": "$39",
@@ -417,10 +417,10 @@
       ],
       "id": "capital-one-savorone",
       "issuer": "Capital One",
+      "last_verified": "2026-11-01",
       "name": "Capital One SavorOne",
       "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Unlimited 3% cash back at grocery stores (excluding superstores), on dining, entertainment, and popular streaming services; 5% on hotels, vacation rentals, and rental cars booked through Capital One Travel; 8% on Capital One Entertainment purchases; 1% on all other purchases; no foreign transaction fees.",
-      "last_verified": "2026-11-01"
+      "rewards_summary": "Unlimited 3% cash back at grocery stores (excluding superstores), on dining, entertainment, and popular streaming services; 5% on hotels, vacation rentals, and rental cars booked through Capital One Travel; 8% on Capital One Entertainment purchases; 1% on all other purchases; no foreign transaction fees."
     },
     {
       "annual_fee": "$0",
@@ -431,10 +431,10 @@
       ],
       "id": "bank-of-america-unlimited-cash-rewards",
       "issuer": "Bank of America",
+      "last_verified": "2026-11-02",
       "name": "Bank of America Unlimited Cash Rewards",
       "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Unlimited 1.5% cash back on all purchases, with no cap and no bonus categories to track; cash rewards do not expire as long as the account remains open; no annual fee.",
-      "last_verified": "2026-11-02"
+      "rewards_summary": "Unlimited 1.5% cash back on all purchases, with no cap and no bonus categories to track; cash rewards do not expire as long as the account remains open; no annual fee."
     },
     {
       "annual_fee": "$895",
@@ -445,10 +445,10 @@
       ],
       "id": "amex-platinum",
       "issuer": "American Express",
+      "last_verified": "2026-11-03",
       "name": "American Express Platinum Card",
       "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "5x Membership Rewards points on flights booked directly with airlines or through American Express Travel, on up to $500,000 of these purchases per calendar year; 5x points on prepaid hotels booked through American Express Travel; 1x point on other purchases; access to the Global Lounge Collection including Centurion Lounges and Priority Pass membership (enrollment required).",
-      "last_verified": "2026-11-03"
+      "rewards_summary": "5x Membership Rewards points on flights booked directly with airlines or through American Express Travel, on up to $500,000 of these purchases per calendar year; 5x points on prepaid hotels booked through American Express Travel; 1x point on other purchases; access to the Global Lounge Collection including Centurion Lounges and Priority Pass membership (enrollment required)."
     },
     {
       "annual_fee": "$0",
@@ -460,10 +460,10 @@
       ],
       "id": "amex-blue-business-plus",
       "issuer": "American Express",
+      "last_verified": "2026-11-06",
       "name": "American Express Blue Business Plus",
       "note": "Business card \u2014 eligibility is a business of any size, including sole proprietors. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "2x Membership Rewards points on every purchase, on the first $50,000 in purchases per calendar year, then 1x point per dollar; points transfer to airline and hotel partners. 2.7% foreign transaction fee; no annual fee, including for employee cards.",
-      "last_verified": "2026-11-06"
+      "rewards_summary": "2x Membership Rewards points on every purchase, on the first $50,000 in purchases per calendar year, then 1x point per dollar; points transfer to airline and hotel partners. 2.7% foreign transaction fee; no annual fee, including for employee cards."
     },
     {
       "annual_fee": "$150 ($0 first year)",
@@ -475,10 +475,10 @@
       ],
       "id": "delta-skymiles-gold-amex",
       "issuer": "American Express",
+      "last_verified": "2026-11-08",
       "name": "Delta SkyMiles Gold American Express Card",
       "note": "First airline co-brand card in the catalog. $0 introductory annual fee for the first year, then $150. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "2x miles on Delta purchases, at restaurants worldwide (including takeout and delivery in the U.S.), and at U.S. supermarkets; 1x mile on all other purchases. First checked bag free on Delta flights for the cardholder and up to 8 companions on the same reservation; second checked bag free on domestic Delta flights for the cardholder. No foreign transaction fee; 15% off Delta award flights (TakeOff 15).",
-      "last_verified": "2026-11-08"
+      "rewards_summary": "2x miles on Delta purchases, at restaurants worldwide (including takeout and delivery in the U.S.), and at U.S. supermarkets; 1x mile on all other purchases. First checked bag free on Delta flights for the cardholder and up to 8 companions on the same reservation; second checked bag free on domestic Delta flights for the cardholder. No foreign transaction fee; 15% off Delta award flights (TakeOff 15)."
     },
     {
       "annual_fee": "$0",
@@ -489,10 +489,10 @@
       ],
       "id": "capital-one-platinum",
       "issuer": "Capital One",
+      "last_verified": "2026-11-09",
       "name": "Capital One Platinum Credit Card",
       "note": "First credit-builder card in the catalog. No rewards and no intro offer; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "No rewards. Unsecured card designed to build or rebuild credit: $0 annual fee, no foreign transaction fee, no security deposit, reports to all three major credit bureaus, and automatic consideration for a higher credit line in as little as 6 months with responsible use.",
-      "last_verified": "2026-11-09"
+      "rewards_summary": "No rewards. Unsecured card designed to build or rebuild credit: $0 annual fee, no foreign transaction fee, no security deposit, reports to all three major credit bureaus, and automatic consideration for a higher credit line in as little as 6 months with responsible use."
     },
     {
       "annual_fee": "$0",
@@ -504,10 +504,10 @@
       ],
       "id": "hilton-honors-amex",
       "issuer": "American Express",
+      "last_verified": "2026-11-11",
       "name": "Hilton Honors American Express Card",
       "note": "Second hotel co-brand card in the catalog; the no-annual-fee entry into Hilton's co-brand lineup. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "7x points at hotels and resorts in the Hilton portfolio; 5x at U.S. restaurants, U.S. supermarkets, and U.S. gas stations; 3x on all other purchases. Complimentary Hilton Honors Silver status; no foreign transaction fee.",
-      "last_verified": "2026-11-11"
+      "rewards_summary": "7x points at hotels and resorts in the Hilton portfolio; 5x at U.S. restaurants, U.S. supermarkets, and U.S. gas stations; 3x on all other purchases. Complimentary Hilton Honors Silver status; no foreign transaction fee."
     },
     {
       "annual_fee": "$150",
@@ -518,10 +518,10 @@
       ],
       "id": "ihg-one-rewards-premier",
       "issuer": "Chase",
+      "last_verified": "2026-11-12",
       "name": "IHG One Rewards Premier Credit Card",
       "note": "Third hotel co-brand card in the catalog; Chase/IHG. Annual fee rose from $99 to $150 in the October 2026 refresh. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "Up to 24x points at IHG hotels and resorts; 5x on flights booked directly, rental cars, dining, grocery stores, and gas stations; 3x on all other purchases. Anniversary free night each year (up to 50,000 points); every fourth reward night free on award stays of 4+ nights. Automatic IHG Gold Elite status; no foreign transaction fee.",
-      "last_verified": "2026-11-12",
       "sources": [
         "onemileatatime.com (IHG One Rewards Premier review, Oct 2026 refresh)",
         "awardwallet.com (IHG Premier review, Nov 2026)",
@@ -537,10 +537,10 @@
       ],
       "id": "world-of-hyatt",
       "issuer": "Chase",
+      "last_verified": "2026-11-13",
       "name": "World of Hyatt Credit Card",
       "note": "Fourth hotel co-brand card in the catalog; Chase/Hyatt. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "4x points at Hyatt; 2x on dining, airline tickets bought directly, local transit and commuting, and gym memberships; 1x elsewhere. Free night at a Category 1-4 Hyatt every cardmember anniversary, plus a second after $15,000 in calendar-year spend. Automatic World of Hyatt Discoverist status; 5 elite night credits each year plus 2 per $5,000 spent; no foreign transaction fee.",
-      "last_verified": "2026-11-13",
       "sources": [
         "travelsummary.com (World of Hyatt Card Review, Nov 2026)",
         "thepointsparty.com (World of Hyatt Credit Card Review 2026)",
@@ -596,7 +596,7 @@
       "issuer": "Chase",
       "last_verified": "2026-11-16",
       "name": "Southwest Rapid Rewards Plus Credit Card",
-      "note": "First Southwest co-brand in the catalog. The $99 fee (up from $69 in 2026) buys a free first checked bag for the cardholder and up to eight companions plus 3,000 anniversary points each year — the bag perk alone can cover the fee for a family that checks bags. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "First Southwest co-brand in the catalog. The $99 fee (up from $69 in 2026) buys a free first checked bag for the cardholder and up to eight companions plus 3,000 anniversary points each year \u2014 the bag perk alone can cover the fee for a family that checks bags. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "2x points on Southwest Airlines purchases and on the first $5,000 in combined gas-station and grocery-store purchases per anniversary year; 1x elsewhere. 3,000 anniversary points each year. Free first checked bag for the cardholder and up to eight companions on the same reservation; Group 5 boarding; 10% flight discount each year; 10,000-point boost toward Companion Pass (ends after 2026). No foreign transaction fees. 19.49%-27.99% variable APR.",
       "sources": [
         "creditcards.chase.com (Southwest Rapid Rewards Plus, issuer page)",
@@ -615,7 +615,7 @@
       "issuer": "Bank of America",
       "last_verified": "2026-11-17",
       "name": "Atmos Rewards Ascent Visa Signature",
-      "note": "First Alaska/Hawaiian co-brand in the catalog. In August 2025 this card replaced the Alaska Airlines Visa Signature; same $95 fee, now under the Atmos Rewards program. The annual Companion Fare — a second seat for $99 plus taxes and fees from $23 — is the whole argument, but it only posts after $6,000 in purchases in the prior anniversary year, so the card only pays off if you fly Alaska or Hawaiian with a companion and spend enough to unlock it. The free first checked bag for the cardholder and up to six companions is ungated. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "First Alaska/Hawaiian co-brand in the catalog. In August 2025 this card replaced the Alaska Airlines Visa Signature; same $95 fee, now under the Atmos Rewards program. The annual Companion Fare \u2014 a second seat for $99 plus taxes and fees from $23 \u2014 is the whole argument, but it only posts after $6,000 in purchases in the prior anniversary year, so the card only pays off if you fly Alaska or Hawaiian with a companion and spend enough to unlock it. The free first checked bag for the cardholder and up to six companions is ungated. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "3x points on Alaska Airlines and Hawaiian Airlines purchases; 2x on gas, EV charging, cable, streaming and local transit; 1x elsewhere. Annual $99 Companion Fare (plus taxes and fees from $23) each anniversary after $6,000 in purchases in the prior anniversary year. Free first checked bag for the cardholder and up to six companions on the same reservation; preferred boarding. 10% points bonus with an eligible Bank of America checking or savings account. No foreign transaction fees.",
       "sources": [
         "nerdwallet.com (Atmos Rewards Ascent Review, updated 2026-09-18)",
@@ -626,9 +626,9 @@
     {
       "annual_fee": "$99 ($0 first year)",
       "best_for": [
-          "airline",
-          "american",
-          "checked bag"
+        "airline",
+        "american",
+        "checked bag"
       ],
       "id": "citi-aadvantage-platinum-select",
       "issuer": "Citi",
@@ -637,9 +637,9 @@
       "note": "First American Airlines co-brand in the catalog; Citi took over Barclays' AAdvantage cards in April 2026 and converted Aviator Red accounts to this card. The $99 fee (waived the first year) buys a free first checked bag for the cardholder and up to four companions on domestic American itineraries \u2014 the bag perk alone can cover the fee for a family that checks bags. Citi and American announced on Oct 27, 2026 that the fee rises to $150 on Jan 24, 2027, with new benefits added the same day. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "2x AAdvantage miles on eligible American Airlines purchases, restaurants and gas stations; 1x elsewhere. Miles earned also post as Loyalty Points toward AAdvantage status. First checked bag free on domestic American itineraries for the cardholder and up to four companions on the same reservation; preferred boarding (Group 5). $125 American Airlines flight discount after $20,000 in purchases in a cardmembership year and renewal. 25% back on inflight food and beverage purchases. No foreign transaction fees.",
       "sources": [
-          "wallethub.com (Citi AAdvantage Platinum Select Review, November 2026)",
-          "moneycrashers.com (Citi AAdvantage Platinum Select Review, published 2026-10-20)",
-          "thepointsparty.com (Citi AAdvantage Platinum Select Review, updated November 2026)"
+        "wallethub.com (Citi AAdvantage Platinum Select Review, November 2026)",
+        "moneycrashers.com (Citi AAdvantage Platinum Select Review, published 2026-10-20)",
+        "thepointsparty.com (Citi AAdvantage Platinum Select Review, updated November 2026)"
       ]
     },
     {
@@ -693,7 +693,7 @@
       "issuer": "Chase",
       "last_verified": "2026-11-21",
       "name": "United Explorer Card",
-      "note": "United's mid-tier co-brand and the second United card in the catalog after the United Club Card. The annual fee rose from $95 to $150 in the 2026 refresh; the $200 annual TravelBank credit belongs to the pricier Quest, not this card — the Explorer instead earns a $100 United travel credit after $10,000 in annual spend. Free first checked bag for the cardmember and one companion, Group 2 priority boarding, and 2 United Club one-time passes per year cover the fee for anyone flying United a few times a year. A 10,000-mile award flight discount unlocks after $20,000 in annual spend, plus over $500 in narrow partner credits (Instacart+, rideshare, Avis/Budget, JSX). Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "United's mid-tier co-brand and the second United card in the catalog after the United Club Card. The annual fee rose from $95 to $150 in the 2026 refresh; the $200 annual TravelBank credit belongs to the pricier Quest, not this card \u2014 the Explorer instead earns a $100 United travel credit after $10,000 in annual spend. Free first checked bag for the cardmember and one companion, Group 2 priority boarding, and 2 United Club one-time passes per year cover the fee for anyone flying United a few times a year. A 10,000-mile award flight discount unlocks after $20,000 in annual spend, plus over $500 in narrow partner credits (Instacart+, rideshare, Avis/Budget, JSX). Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "9x total miles on eligible United flights (6x MileagePlus member miles on the fare plus 3x on the card); 3x on all other eligible United purchases; 2x on hotel stays booked with the hotel and on dining; 1x elsewhere. Up to $120 Global Entry/TSA PreCheck/NEXUS credit every 4 years; 25% back on United inflight purchases; no foreign transaction fees.",
       "sources": [
         "creditcards.chase.com (United Explorer Card, issuer site)",
@@ -713,7 +713,7 @@
       "issuer": "American Express",
       "last_verified": "2026-11-22",
       "name": "Delta SkyMiles Platinum American Express Card",
-      "note": "The mid-tier Delta co-brand, sitting between the Gold ($150, already in the catalog) and the Reserve. The annual companion certificate is the whole argument: after each renewal it covers a companion's round-trip Main Cabin ticket (U.S., Mexico, Caribbean, Central America; not Basic Economy) for taxes and fees only, so one trip can cover the $350 fee — but no certificate arrives in year one. The 2,500 MQD head start each year is half the 5,000 MQDs needed for Silver Medallion, plus 1 MQD per $20 spent. Up to $390 a year in narrow credits ($150 Delta Stays, $10/month Resy, $10/month rideshare; enrollment required). No Sky Club access. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "The mid-tier Delta co-brand, sitting between the Gold ($150, already in the catalog) and the Reserve. The annual companion certificate is the whole argument: after each renewal it covers a companion's round-trip Main Cabin ticket (U.S., Mexico, Caribbean, Central America; not Basic Economy) for taxes and fees only, so one trip can cover the $350 fee \u2014 but no certificate arrives in year one. The 2,500 MQD head start each year is half the 5,000 MQDs needed for Silver Medallion, plus 1 MQD per $20 spent. Up to $390 a year in narrow credits ($150 Delta Stays, $10/month Resy, $10/month rideshare; enrollment required). No Sky Club access. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "3x miles on Delta purchases and hotels booked directly with the hotel; 2x at restaurants worldwide and U.S. supermarkets; 1x elsewhere. Annual companion certificate after renewal (round-trip Main Cabin, companion pays taxes and fees). First checked bag free for the cardholder and up to 8 companions on the same reservation, second bag free for the cardholder on domestic flights; priority boarding. 15% off Delta award flights (TakeOff 15); Global Entry/TSA PreCheck credit every 4 years; 20% back on Delta inflight purchases; no foreign transaction fees.",
       "sources": [
         "nerdwallet.com (Delta SkyMiles Platinum worth its fee, updated 2026-10-29)",
@@ -733,7 +733,7 @@
       "issuer": "Chase",
       "last_verified": "2026-11-23",
       "name": "Southwest Rapid Rewards Priority Credit Card",
-      "note": "Chase's top personal Southwest card and the second Southwest co-brand in the catalog (the $99 Plus is already here). The 2025 refresh removed the old $75 annual Southwest travel credit and the four upgraded boardings, so the $229 fee now has to be justified by seating: a free Preferred seat at booking and free Extra Legroom upgrades within 48 hours of departure (when available), for the cardholder and up to eight companions. The 7,500 anniversary points are worth roughly $94 at TPG's October 2026 valuation, leaving about $135 of fee to cover with the seat and bag perks. Southwest announced further Rapid Rewards changes effective December 2, 2026 — verify current terms on the issuer's site before applying. Intro offers omitted as they change often.",
+      "note": "Chase's top personal Southwest card and the second Southwest co-brand in the catalog (the $99 Plus is already here). The 2025 refresh removed the old $75 annual Southwest travel credit and the four upgraded boardings, so the $229 fee now has to be justified by seating: a free Preferred seat at booking and free Extra Legroom upgrades within 48 hours of departure (when available), for the cardholder and up to eight companions. The 7,500 anniversary points are worth roughly $94 at TPG's October 2026 valuation, leaving about $135 of fee to cover with the seat and bag perks. Southwest announced further Rapid Rewards changes effective December 2, 2026 \u2014 verify current terms on the issuer's site before applying. Intro offers omitted as they change often.",
       "rewards_summary": "4x points on Southwest purchases; 2x at gas stations and restaurants; 5x on Lyft through 12/31/2027; 1x elsewhere. 7,500 anniversary points each year. Free first checked bag for the cardholder and up to eight companions on the same reservation; Group 5 boarding. 25% back on inflight purchases including Wi-Fi. 10,000-point Companion Pass qualifying boost in 2026; 2,500 tier qualifying points per $5,000 spent in 2026 (from 2027, 1 TQP per $1 spent). No foreign transaction fees.",
       "sources": [
         "thepointsguy.com (Southwest Priority Credit Card review, Nov 2026)",
@@ -754,7 +754,7 @@
       "issuer": "Chase",
       "last_verified": "2026-12-02",
       "name": "Southwest Rapid Rewards Premier Credit Card",
-      "note": "The mid-tier Southwest co-brand, completing the Southwest trio in the catalog (Plus $99, Premier $149, Priority $229). The $149 fee sits between the Plus and Priority: it doubles the Plus anniversary points to 6,000 a year, adds a 15% flight discount promo code each anniversary year and a complimentary Preferred seat within 48 hours of departure (when available), and keeps the free first checked bag for the cardholder and up to eight companions. The earn is 3x on Southwest purchases and 2x on the first $8,000 in combined grocery and restaurant purchases per year. Southwest announced further Rapid Rewards changes effective December 2, 2026 — verify current terms on the issuer's site before applying. Intro offers omitted as they change often.",
+      "note": "The mid-tier Southwest co-brand, completing the Southwest trio in the catalog (Plus $99, Premier $149, Priority $229). The $149 fee sits between the Plus and Priority: it doubles the Plus anniversary points to 6,000 a year, adds a 15% flight discount promo code each anniversary year and a complimentary Preferred seat within 48 hours of departure (when available), and keeps the free first checked bag for the cardholder and up to eight companions. The earn is 3x on Southwest purchases and 2x on the first $8,000 in combined grocery and restaurant purchases per year. Southwest announced further Rapid Rewards changes effective December 2, 2026 \u2014 verify current terms on the issuer's site before applying. Intro offers omitted as they change often.",
       "rewards_summary": "3x points on Southwest Airlines purchases; 2x points on the first $8,000 in combined grocery-store and restaurant purchases per anniversary year; 1x elsewhere. 6,000 anniversary points each year plus a 15% flight discount promo code each anniversary year (excludes Basic fare). Free first checked bag for the cardholder and up to eight companions on the same reservation; Group 5 boarding; complimentary Preferred seat within 48 hours of departure when available. 25% back on inflight purchases. No foreign transaction fees. 19.49%-27.99% variable APR.",
       "sources": [
         "creditcards.chase.com (Southwest Rapid Rewards Premier, issuer page)"
@@ -814,7 +814,7 @@
       "issuer": "Chase",
       "last_verified": "2026-11-27",
       "name": "IHG One Rewards Premier Select Credit Card",
-      "note": "The brand-new top of the IHG ladder, launched October 1, 2026 in Chase's IHG portfolio overhaul, sitting above the $150 Premier (also in the catalog). The $350 fee is covered on paper by the credits alone — $300/yr food & beverage credit at IHG properties ($75 per quarter) plus a $200/yr airline credit (requires a single flight purchase over $250) plus up to $50/yr United TravelBank Cash — but only if you actually use them at IHG hotels and on flights. The real headline is automatic Platinum Elite status (60% bonus on base points, Confirmable Suite Upgrades, early check-in/late checkout) plus 20 elite night credits every calendar year, an anniversary Free Night Reward each year (up to 60,000 points, top-up allowed), and every fourth reward night free on 4+ night award stays. Only worth it if you stay at IHGs often enough to use the quarterly F&B credit and the free night; otherwise the $150 Premier is the better buy. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "The brand-new top of the IHG ladder, launched October 1, 2026 in Chase's IHG portfolio overhaul, sitting above the $150 Premier (also in the catalog). The $350 fee is covered on paper by the credits alone \u2014 $300/yr food & beverage credit at IHG properties ($75 per quarter) plus a $200/yr airline credit (requires a single flight purchase over $250) plus up to $50/yr United TravelBank Cash \u2014 but only if you actually use them at IHG hotels and on flights. The real headline is automatic Platinum Elite status (60% bonus on base points, Confirmable Suite Upgrades, early check-in/late checkout) plus 20 elite night credits every calendar year, an anniversary Free Night Reward each year (up to 60,000 points, top-up allowed), and every fourth reward night free on 4+ night award stays. Only worth it if you stay at IHGs often enough to use the quarterly F&B credit and the free night; otherwise the $150 Premier is the better buy. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "Up to 28x total points at IHG hotels and resorts (12x from the card, 10x from IHG membership, 6x from Platinum Elite status); 6x on dining and all other travel including rideshare; 3x on all other purchases. Automatic IHG Platinum Elite status. Up to $300/yr in food & beverage rewards at IHG properties ($75 per quarter). $200/yr airline statement credit on a single flight purchase over $250. Up to $50/yr United TravelBank Cash (registration required). Anniversary Free Night Reward each year (up to 60,000 points). 20 elite night credits each calendar year. Every fourth reward night free on award stays of 4+ nights. No foreign transaction fees.",
       "sources": [
         "nasdaq.com (Chase/IHG press release, Oct 2026 launch)",
@@ -859,7 +859,7 @@
       "issuer": "Capital One",
       "last_verified": "2026-11-28",
       "name": "Capital One Venture X Business",
-      "note": "Capital One's top business travel card and the premium sibling of the $95 Venture Business (also in the catalog). Same flat 2x miles on everything, but the $395 fee buys a $300 annual travel credit for bookings through Capital One Business Travel, 10x miles on hotels and rental cars and 5x on flights and vacation rentals booked through the portal, 10,000 bonus miles every anniversary starting in year one, and lounge access for the primary cardholder at Capital One Lounges plus 1,300+ lounges worldwide — the $300 credit plus the anniversary miles cover most of the fee before you count a single mile flown. It is a charge-style card with no preset spending limit, designed to be paid in full, with Hertz President's Circle status, a $100 experience credit on Premier Collection hotel bookings, and free employee cards. The honest catch: $395 only makes sense if the business actually books travel through Capital One's portal and uses the lounge access; a business that mostly wants flat 2x miles should take the $95 Venture Business instead, and like most business cards Capital One reports it to your personal credit report. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "Capital One's top business travel card and the premium sibling of the $95 Venture Business (also in the catalog). Same flat 2x miles on everything, but the $395 fee buys a $300 annual travel credit for bookings through Capital One Business Travel, 10x miles on hotels and rental cars and 5x on flights and vacation rentals booked through the portal, 10,000 bonus miles every anniversary starting in year one, and lounge access for the primary cardholder at Capital One Lounges plus 1,300+ lounges worldwide \u2014 the $300 credit plus the anniversary miles cover most of the fee before you count a single mile flown. It is a charge-style card with no preset spending limit, designed to be paid in full, with Hertz President's Circle status, a $100 experience credit on Premier Collection hotel bookings, and free employee cards. The honest catch: $395 only makes sense if the business actually books travel through Capital One's portal and uses the lounge access; a business that mostly wants flat 2x miles should take the $95 Venture Business instead, and like most business cards Capital One reports it to your personal credit report. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "Unlimited 2x miles on every purchase, no caps or categories. 10x miles on hotels and rental cars and 5x miles on flights and vacation rentals booked through Capital One Business Travel. Transfer miles to 15+ airline and hotel loyalty programs. $300 annual travel credit for bookings through Capital One Business Travel. 10,000 bonus miles every year, starting on the first anniversary. Up to $120 Global Entry or TSA PreCheck statement credit every four years. Complimentary airport lounge access for the primary cardholder (Capital One Lounges and 1,300+ lounges worldwide). Hertz President's Circle status. Free employee cards that also earn 2x miles. No preset spending limit; no foreign transaction fees.",
       "sources": [
         "capitalone.com (Venture X Business card page, Nov 2026)",
@@ -884,7 +884,7 @@
       "issuer": "American Express",
       "last_verified": "2026-11-29",
       "name": "American Express Business Gold Card",
-      "note": "Amex's mid-tier business card and the catalog's first card that picks its own bonus categories: it earns 4x Membership Rewards points on the business's top two spending categories each billing cycle, chosen automatically from six eligible categories (U.S. advertising, electronics/software and cloud services, U.S. gas stations, U.S. restaurants, transit, and monthly wireless charges), on the first $150,000 in combined purchases each calendar year, then 1x. It also earns 3x on flights and prepaid hotels booked through Amex Travel, and comes with $240 a year in flexible business credits ($20 a month toward eligible shipping, food delivery, or office-supply purchases). The honest catch: the $375 fee only pays off if the business concentrates real spend in two of those six categories — a business with spread-out spending earns more from a flat 2x card like the Capital One Venture Business ($95) also in this catalog. No foreign transaction fees. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "note": "Amex's mid-tier business card and the catalog's first card that picks its own bonus categories: it earns 4x Membership Rewards points on the business's top two spending categories each billing cycle, chosen automatically from six eligible categories (U.S. advertising, electronics/software and cloud services, U.S. gas stations, U.S. restaurants, transit, and monthly wireless charges), on the first $150,000 in combined purchases each calendar year, then 1x. It also earns 3x on flights and prepaid hotels booked through Amex Travel, and comes with $240 a year in flexible business credits ($20 a month toward eligible shipping, food delivery, or office-supply purchases). The honest catch: the $375 fee only pays off if the business concentrates real spend in two of those six categories \u2014 a business with spread-out spending earns more from a flat 2x card like the Capital One Venture Business ($95) also in this catalog. No foreign transaction fees. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "4x Membership Rewards points on the top two eligible categories where the business spends the most each billing cycle, from six categories (U.S. advertising, electronics/software and cloud, U.S. gas stations, U.S. restaurants, transit, monthly wireless charges), on the first $150,000 in combined purchases per calendar year, then 1x. 3x points on flights and prepaid hotels booked on amextravel.com or the Amex Travel App. 1x on all other eligible purchases. $240/year in flexible business credits ($20/month for eligible shipping, food delivery, or office-supply purchases). Points transfer to 20+ airline and hotel partners. No foreign transaction fees.",
       "sources": [
         "americanexpress.com (Business Gold Card page, Nov 2026)",
@@ -1021,12 +1021,28 @@
       "issuer": "American Express",
       "last_verified": "2026-12-06",
       "name": "American Express Business Platinum Card",
-      "note": "Annual fee recently rose to $895 (was $695). Premium business travel card — only worth it if the lounge access and Amex Travel credits offset the fee. Verify current terms on the issuer's site before applying.",
+      "note": "Annual fee recently rose to $895 (was $695). Premium business travel card \u2014 only worth it if the lounge access and Amex Travel credits offset the fee. Verify current terms on the issuer's site before applying.",
       "rewards_summary": "5X Membership Rewards points on flights and prepaid hotels booked on AmexTravel.com; 35% points back when using Pay with Points for flights with a selected qualifying airline (up to 1,000,000 points back per year); no foreign transaction fees; access to 1,550+ airport lounges worldwide including Centurion Lounges; no preset spending limit.",
       "sources": [
         "americanexpress.com (Business Platinum Card page, Dec 2026)"
       ]
+    },
+    {
+      "annual_fee": "$795",
+      "best_for": [
+        "business travel",
+        "travel",
+        "points",
+        "transfer partners",
+        "advertising"
+      ],
+      "id": "chase-sapphire-reserve-business",
+      "issuer": "Chase",
+      "last_verified": "2026-12-07",
+      "name": "Chase Sapphire Reserve for Business",
+      "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "8X points on purchases through Chase Travel; 5X on Lyft rides through 9/30/27; 4X on flights and hotels booked direct; 3X on social media and search engine advertising (first $1M per year); 1X elsewhere. $300 annual travel credit; Chase Sapphire Lounge by The Club and Priority Pass lounge access; employee cards at no additional cost."
     }
   ],
-  "last_verified": "2026-12-06"
+  "last_verified": "2026-12-07"
 }
