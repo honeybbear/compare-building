@@ -1042,7 +1042,22 @@
       "name": "Chase Sapphire Reserve for Business",
       "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "8X points on purchases through Chase Travel; 5X on Lyft rides through 9/30/27; 4X on flights and hotels booked direct; 3X on social media and search engine advertising (first $1M per year); 1X elsewhere. $300 annual travel credit; Chase Sapphire Lounge by The Club and Priority Pass lounge access; employee cards at no additional cost."
+    },
+    {
+      "annual_fee": "$595",
+      "best_for": [
+        "american airlines",
+        "airport lounges",
+        "travel",
+        "points"
+      ],
+      "id": "citi-aadvantage-executive",
+      "issuer": "Citi",
+      "last_verified": "2026-12-08",
+      "name": "Citi / AAdvantage Executive World Elite Mastercard",
+      "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "4X miles on eligible American Airlines purchases (5X after $150,000 in purchases in a calendar year); 12X on eligible AAdvantage Hotels and AAdvantage Cars bookings; 1X elsewhere. Full Admirals Club membership (100+ lounges, up to 2 guests); first checked bag free on domestic American itineraries; up to $500/yr American Airlines Vacations credits; up to $200/yr inKind dining credits; up to $180/yr Lyft credits; up to $120/yr Avis/Budget credits; up to $100/yr inflight and Admirals Club credits; $120 Global Entry/TSA PreCheck credit every 4 years; no foreign transaction fees."
     }
   ],
-  "last_verified": "2026-12-07"
+  "last_verified": "2026-12-08"
 }
