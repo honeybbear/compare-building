@@ -1058,25 +1058,47 @@
       "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
       "rewards_summary": "4X miles on eligible American Airlines purchases (5X after $150,000 in purchases in a calendar year); 12X on eligible AAdvantage Hotels and AAdvantage Cars bookings; 1X elsewhere. Full Admirals Club membership (100+ lounges, up to 2 guests); first checked bag free on domestic American itineraries; up to $500/yr American Airlines Vacations credits; up to $200/yr inKind dining credits; up to $180/yr Lyft credits; up to $120/yr Avis/Budget credits; up to $100/yr inflight and Admirals Club credits; $120 Global Entry/TSA PreCheck credit every 4 years; no foreign transaction fees."
     },
-  {
-    "annual_fee": "$0",
-    "best_for": [
-      "airline miles",
-      "no annual fee",
-      "dining",
-      "delta",
-      "beginners"
-    ],
-    "id": "delta-skymiles-blue-amex",
-    "issuer": "American Express",
-    "last_verified": "2026-12-09",
-    "name": "Delta SkyMiles Blue American Express Card",
-    "note": "The entry-level Delta co-brand, completing the Blue ($0) / Gold ($150) / Platinum ($350) / Reserve ($650) family in the catalog. The $0 fee is the whole point: 2x miles on Delta purchases and at restaurants worldwide, 1x elsewhere, with no foreign transaction fees and 20% back on Delta in-flight food and beverage purchases. The honest catch: no free checked bag, no priority boarding, no lounge access, and no companion certificate -- those start at Gold and up -- so this is a miles-earning card for occasional Delta flyers, not a travel-perks card. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-    "rewards_summary": "2x miles on Delta purchases and at restaurants worldwide; 1x mile on all other eligible purchases. 20% back on Delta in-flight purchases of food and beverages (statement credit). Pay with Miles: up to $50 off a flight for every 5,000 miles redeemed on delta.com. No foreign transaction fees; no lounge access.",
-    "sources": [
-      "americanexpress.com (Delta SkyMiles Blue American Express Card page, Dec 2026)"
-    ]
-  }
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "airline miles",
+        "no annual fee",
+        "dining",
+        "delta",
+        "beginners"
+      ],
+      "id": "delta-skymiles-blue-amex",
+      "issuer": "American Express",
+      "last_verified": "2026-12-09",
+      "name": "Delta SkyMiles Blue American Express Card",
+      "note": "The entry-level Delta co-brand, completing the Blue ($0) / Gold ($150) / Platinum ($350) / Reserve ($650) family in the catalog. The $0 fee is the whole point: 2x miles on Delta purchases and at restaurants worldwide, 1x elsewhere, with no foreign transaction fees and 20% back on Delta in-flight food and beverage purchases. The honest catch: no free checked bag, no priority boarding, no lounge access, and no companion certificate -- those start at Gold and up -- so this is a miles-earning card for occasional Delta flyers, not a travel-perks card. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "2x miles on Delta purchases and at restaurants worldwide; 1x mile on all other eligible purchases. 20% back on Delta in-flight purchases of food and beverages (statement credit). Pay with Miles: up to $50 off a flight for every 5,000 miles redeemed on delta.com. No foreign transaction fees; no lounge access.",
+      "sources": [
+        "americanexpress.com (Delta SkyMiles Blue American Express Card page, Dec 2026)"
+      ]
+    },
+    {
+      "annual_fee": "$395",
+      "best_for": [
+        "airline miles",
+        "lounge access",
+        "alaska",
+        "hawaiian",
+        "companion award",
+        "premium travel"
+      ],
+      "id": "atmos-rewards-summit-visa-infinite",
+      "issuer": "Bank of America",
+      "last_verified": "2026-12-10",
+      "name": "Atmos Rewards Summit Visa Infinite",
+      "note": "Alaska + Hawaiian's premium co-brand (Bank of America), completing the Atmos family in the catalog alongside the $95 Ascent. The $395 fee buys the Global Companion Award: 25,000 points off a companion's award ticket every anniversary (any cabin, on Alaska, Hawaiian, oneworld and partner awards), plus a 100,000-point award after $60,000 spend in a card year. Also 8 Alaska Lounge passes a year, 1 status point per $2 spent plus 10,000 on each anniversary, free checked bag and preferred boarding for the cardholder and up to 6 guests, and a $50 voucher for a 2+ hour delay or cancellation. The honest catch: the companion award only pays off if you actually redeem points for two people, and $395 is steep for occasional flyers -- the $95 Ascent keeps the $99 companion fare instead. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "3x points on eligible dining, foreign purchases, and Alaska/Hawaiian purchases; 1x point on all other purchases. 10% rewards bonus with an eligible Bank of America account. No foreign transaction fees; up to $120 statement credit for TSA PreCheck or Global Entry every 4 years.",
+      "sources": [
+        "Alaska Airlines / Bank of America press release, Aug 20, 2026 (PRNewswire)",
+        "thepointsguy.com (Atmos Rewards Summit card offers, Nov 2026)",
+        "thepointsquest.com (Atmos Rewards Summit review, facts checked Oct 23, 2026 on BofA/Atmos pages)"
+      ]
+    }
   ],
-  "last_verified": "2026-12-09"
+  "last_verified": "2026-12-10"
 }
