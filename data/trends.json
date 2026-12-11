@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-10T22:09:37Z",
+  "fetched_at": "2026-12-11T14:44:38Z",
   "sources": [
     "Google News RSS",
     "Hacker News API"
   ],
   "topics": [
     {
-      "title": "Best 0% APR Credit Cards of December 2026 - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckdUQVdJMUFocVRUVGZIRXJybmVzaGdWV0JCdUc3UjZlSHRHOFh3MTZHTWFPZWFyU0Q2Rm41VjRxT0U1SFRXMVU1VGNGcDItR01DNU4tZ1pmRlFyT0VWV0Q3SmtPQnI5UHBkYlJ3eVE1T250Q085SDc0UU5EOU5ZbmJYWQ?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "title": "The Best Flat-Rate Cash Back Card for December 2026 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYktoRG9mY1h4MGRMNlFWNHRpSEZWNUVjWjhpREdjajFSU1M5cU14bk93OGIyajdIQnhXenJmUG9HdlJmWkFOOWdUVjFtaU1VeU9ZYUgtVHp0NElRTFVxNjhLVXpaWk02TEtYMlY0ekVjck1RQzNfYkplYTVrYmx4OFNHRjZkbjFzWlE1ZVN2UTlLdUwwelNzTzJrU0YxYjFvQlRF?oc=5",
+      "source": "The Motley Fool",
+      "published": "Fri, 11 Dec 2026 12:30:37 GMT",
       "query": "best credit cards 2026"
     },
     {
@@ -23,7 +23,28 @@
       "title": "7 credit cards to consider opening before 2027 - The Points Guy",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2dMRzF1SHdkNktfMFo1Rm1QbVZNRkxlN1YzSnNwVWVFV0pQQ250ZGNVYzdvcTZ4c3FLWl9aWEVFYlpjUVlyYXl5UTFOTTd6SnFydE1lUS1MRl9aUmtTQTNDcU1PcklzSjdxd3JPN3JLU1dOTDZ2S0Z3aHU1TlRlZjl6czVxdw?oc=5",
       "source": "The Points Guy",
-      "published": "Wed, 09 Dec 2026 16:01:22 GMT",
+      "published": "Wed, 09 Dec 2026 16:02:52 GMT",
+      "query": "best credit cards 2026"
+    },
+    {
+      "title": "Best CD rates today, Friday, December 11, 2026: Several strong rates to consider, even up to 4.85% APY - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORmc3TWF4Z3FIZm5iaWZBVlZ2dGN2c2VOWGlLY2dWQzlYekxyS3RSZjVldGNDOHE4V1N1NVpPTGxVcWxMdVQ4eHZvdnRUNUNzbnZ0bXpOZ0Q4Y2QzX3FnQWszay1BTXJuTFpQYVVJY3VpQTRGR3MwN3JuZEJ4b1U1aXllVG90R3pSU0pBNjFENUY1SlRSUGFWXzFEVzVsZWg1MXdVYUZmeVJNMHQtbFpoY3FlbDhoaVRSdmFRdUQ0bFJkQ1pSbDdzZmk2MjZUMEQ2dEJvRXpxWEQzNllHTjJLSXRJRVFZM0d2TTgtSlhpM29wc1VOMHlMNGwtYXpQZw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "query": "best credit cards 2026"
+    },
+    {
+      "title": "5 Best Business Credit Cards for Businesses Using AI [2026] - Upgraded Points",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2R3cFNQSFZtNUdLYVdpYkRMZDNxSFZwSkFOdlRrLVQ2WHM0UzNEMXpKNXplNjR0Rzh5Q0M5SlJISW84MEo4ZDJfb3BPX1cwX2UySm9WdW8xOWpoZ2k2cGRnbGl6WXlVcWFjeWU3VDZaRGthWVRjYVZ3OHh5NFgyUU1aSVdxaFNrVFE?oc=5",
+      "source": "Upgraded Points",
+      "published": "Mon, 07 Dec 2026 13:20:16 GMT",
+      "query": "best credit cards 2026"
+    },
+    {
+      "title": "9 valuable credit card welcome bonuses ending soon: Earn $1,000+ in travel with the top offers - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95dWtKTHNHMzhDNXo1NkdXLThfWlZfVjJJWTdpMms5MjZVN1hHZ2dydGhIMEdmYnV6TnZmOElXZTc1VjNUSE9xclZpNndtTlFfdndzQ0ktNHJFQ29PUVM0RmZEel95R1I5Tk9JeGMyRWZwTWxrbl9N0gF8QVVfeXFMT09ZaklCTmlNUDlkTHZqcmpyRFZqM21CaHdoR1FnenBrUGx2aVlMdnQxcExkNEFvVkxHRjA2dTVsc3JTMlk1VVpDa2Z5QnNMZHBNNjVVcjNpbHlHRDlQWFJvQUNGV2M1eXdIdDlpbXlFTk90TjFYN1FjcEpmRw?oc=5",
+      "source": "CNBC",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
       "query": "best credit cards 2026"
     },
     {
@@ -41,66 +62,45 @@
       "query": "best credit cards 2026"
     },
     {
-      "title": "Which Banks Are Closing the Most Branches in 2026? | Banking Advice | U.S. News - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFNQMzdnOWxVVGQwamloTHJ4TWVUZHZEcExNZ2tEcEZaWGpUdWVjMFRuTW5fVmhTX1dFdmV3UllXYmZ6LXpELVZmbXFkdkRXX0lreUVxd1hYcUw0SFhJbmRndmtqV3FxXzZoaDZYeExQemxXWnRZbG1Td0g0cUxGU0pMUTF4UmZRVDl5X29fUl9KUDZWc1E?oc=5",
-      "source": "U.S. News & World Report",
-      "published": "Thu, 10 Dec 2026 14:38:15 GMT",
-      "query": "best credit cards 2026"
-    },
-    {
-      "title": "What are VA loan rates today, Dec. 10, 2026 — and the best lenders - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lVTlTQ2VPV2d3cVByTkRvMVpoY0ZZZkhVUVVLVktNOUc5VGowVzVGWDMxcUtDRkVkSDRybUxHdjlFcWZPSzludEczVVdXbmZ5SHNaZFRpWWI5VGc4S3hra2xmZlVuelFxUUlOcVR3WnRwQTAzYllXMdIBfkFVX3lxTE9mWE9pVjBCbkVUVVVDZjFsNzcxT1h2T29qdmlGamtvMFZhUmpSVHpPX1JXcXZ4M1dXcFo0aDhwaFhfU3M4NVI1OUxVb294YTdGY2dxbGx5NG92d3BhVW04Zl9oMThxWEtTaWFySHpPWUprcmVaZENyZTlua2RVQQ?oc=5",
-      "source": "CNBC",
-      "published": "Thu, 10 Dec 2026 15:30:12 GMT",
-      "query": "best credit cards 2026"
-    },
-    {
-      "title": "The 6 Best Credit Cards for Active-Duty Military in December 2026 [Waived Annual Fees] - Upgraded Points",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aSFZTdGw1YkNIVllReTdPNWltbkZvbGxlMGVZRm5uOVEyZ2pRUlN3dDN5dXhvc2FmRklSQnV5QW8yTk1aVVJCWVozWVZsRThUU3NXR3NIbHNRWHhOMGc?oc=5",
-      "source": "Upgraded Points",
-      "published": "Sun, 06 Dec 2026 22:20:30 GMT",
-      "query": "best credit cards 2026"
+      "title": "Best Cash Back Credit Cards For 2027 - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR3VrWE1Ba2hJMU40TWZVaGJTOGw0MHJiWFYycnVnQ2dreG51ZVJ0YW10NFZPbGN5Z0tGNEIwUE5iQWpHQ3pMU0ZHdVdzbTZsbC1vZ0tXam5VYktMSjJqYlNHUDQwd0JvUk1xV0h3N3djYk40QmZEMGxlUWRHNVVMMDhXMA?oc=5",
+      "source": "Forbes",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "query": "best cash back credit cards"
     },
     {
       "title": "Earn up to 100,000 points on holiday spending with these 4 credit card welcome bonuses - CNBC",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMlRzbFRRSFNPbng2ZDRMc3RTckFiYzhlYzczdVdLWmNEWEp0aUxaTjl6UFBuOFRnVUlhMmFVdmNlV0dyUmgtZzVhWkJVYTQwMkVzbGYxdENuMGdmZ3luLUFqWHJFWVN4X2R0RUtqUWQzX0tOQnpKa1lMcEtGQdIBgwFBVV95cUxPODFlV1h3MmxVSXlLSDktcFU4Tm5feXN3SFRhZVNRT2RYbFVfR3JrSTUwQ3Q4eVRyYl9ETmdFNlJPQThpajNhTDE2WkFlcjZULVZPQjVUdEJobEo3ZTYxN3VRd1pBcGNhYk9ZblRfd192cGRTSE1iN2xEcWcwRWExdDloYw?oc=5",
       "source": "CNBC",
-      "published": "Thu, 10 Dec 2026 20:12:28 GMT",
+      "published": "Thu, 10 Dec 2026 16:28:57 GMT",
       "query": "best cash back credit cards"
     },
     {
-      "title": "Best Cash Back Credit Cards For 2027 - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR3VrWE1Ba2hJMU40TWZVaGJTOGw0MHJiWFYycnVnQ2dreG51ZVJ0YW10NFZPbGN5Z0tGNEIwUE5iQWpHQ3pMU0ZHdVdzbTZsbC1vZ0tXam5VYktMSjJqYlNHUDQwd0JvUk1xV0h3N3djYk40QmZEMGxlUWRHNVVMMDhXMA?oc=5",
-      "source": "Forbes",
-      "published": "Wed, 02 Dec 2026 12:23:57 GMT",
+      "title": "6 surprisingly good reasons you might want to add an authorized user to your Bilt Card - The Points Guy",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNTGlMaUJGVEtwTm9PSXFaTkplbm9ZMy1EVEJQRFF6SzNQenRxall2cjNXMmtGWWVaX0hsQ0ZhNE42bnY2bXljbDJGdll5MWdHUmNTZTBlS2t2YXRaRXhLNkxtWmxNMzExeVVzU3JhaTFXSTY2c3c?oc=5",
+      "source": "The Points Guy",
+      "published": "Fri, 11 Dec 2026 14:35:37 GMT",
       "query": "best cash back credit cards"
     },
     {
-      "title": "New study ranks best credit cards for shopping - This Week in Worcester",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FMEhzdkpLV0k3Q0FXWWd2aDhHczJ5NzJQMUZIellzeGdGNzRJTmM3NTltaTRGdmQ0NFRtYVE0U0NNQU81ZkxuZE13RHZJdG5FT2tyNjlZTjVBREJ6UVE2QWd0MVNuZjBCVld3U1p0UEctTkQyYTJjVg?oc=5",
-      "source": "This Week in Worcester",
-      "published": "Thu, 10 Dec 2026 21:07:40 GMT",
-      "query": "best cash back credit cards"
-    },
-    {
-      "title": "This under-the-radar credit card saves me $170 each year - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGtWcnBlU0RjQmNFbzZKS09tOGpTelhrd2VYTkJQYmQtTEZ1blNZZUl4TlVXYUZkOGNkY0UxdXJpbDk4OElJWHdBSFlILTdVaVV0elAwM3l3X2Z2cjdNOERUYXRRZFd1UDBZNC02SEVZTmFYMmZ2OE1lTUl4ejZRdldKTElkMTBPVUx5SFhiUUIxSG9DeGxmUDk0cTNxeVJTUHZMeDJWa3JWbWJ6bi1YcGVCRWFlNWxNSGVXWmticl9ISlpVbUQ2SE4yUk42UXc?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 09 Dec 2026 21:50:47 GMT",
-      "query": "best cash back credit cards"
-    },
-    {
-      "title": "Cash-Back Credit Cards That Feel High-End - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa2l6dVZVVkZnX1VzcXh3RlBvdmFHcW5yeDZoVzA0M0tNc0otNUc0V3BXcUhRWFVVTVFvZ3hwZGM2UWh6LWtjUFljX3NVU3l0d2Fhbmo2c3VnWFpHcXJrOW5WRDhlaGxKZ1c5NTYzM1V0dGl5UXBPcG1mdkpzdUI5RExaTlV4TkNYRnV4LUF2alY?oc=5",
+      "title": "Discover vs. Capital One Credit Cards - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRF9wN1lvelNPN0R1aVlxSWVRampudDNmSV9YWDViQlRwR0J1bWdPbVVIM0gyM0JmdXRONjEyWTl0OTFhc0RzeHQwY2hPNjRvLXQ0Y2lXWDRjck1lOXo0YWQ5cVAxRzBuZHlyYlU2QlBLNHM4Y0xTRllwV1h4ejF4bmZ4alFzd1NQU3c?oc=5",
       "source": "NerdWallet",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
       "query": "best cash back credit cards"
     },
     {
-      "title": "Our Top Cash Back Card of December 2026: Earn up to 5% Back - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1FIRlFzRUtKbFlYeEpONWdvWF96ZzhZeEEyUUlDd3dJY19rZWxpbnVwdWpFcU1uLUZ1eVp6bVBBY0xBT09OdWFvR202UHpIcUI2RHdXc1BMUE9wNk5hbkptd05udUpVMFRQZXBjYTdWbDBla2x5TmxVNmEwT093WUE3ZkJuNlNLeEtxMEN4ZktuaDFLcmNoak5FdlFXNFgzamdHR09DYUZYbkk?oc=5",
+      "title": "Best credit cards for Amazon holiday shopping: Earn more on every gift - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWRiQ1ZsOHdqTHpnVFJZVlhTUXdqY0F4Wkw0Zm84b3MyOXkxYnJleGIyc2pfQldXbUhUOWx1MW1xT3cxSVAySUZ4RmlNbnhPd0pRSE1xWHRTOFljWlZlSDIzdnZVNXBsZWRfN19RTm50RTFGM1JDa2MxYS1lSkRhdlJRaVB5X3lmZjFYWEtIQWJLU1BPNkw1c3FqU0FzOGFVYi1sRy1GamhDS281d0pjaVgxTnNWZw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "query": "best cash back credit cards"
+    },
+    {
+      "title": "Chase Freedom Unlimited® vs. Citi Double Cash® Card: Which Cash Back Card Is Better for Balance Transfers? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQm8xcHJ3QzNqb3RwX3hpN0hna1hVNk5CblpXTTQtdF96aHdQVFFDanRtMWJ5aHVGUDQ1N01qXzA2SllBU0c0X1NzRk90UEJEVl9mVm9SNUV0bTNnYlhURW5Odm1ZWDNwM0hJRFYwUVNNT2kwazlrUlo5SUF4UGh1VkpCYmRpSHlGa3ZjVURwb2RLYWk1MzN6MjlLemwzMTJXOU9OWDJMWnlWQ1V3bW9QU3ZUbGMzcFpFYXBmWjN0eFB1ZDBTRzdUalFZTUJRekRVRHJnWVhfUGdhWEU4YTg4?oc=5",
       "source": "The Motley Fool",
-      "published": "Sun, 06 Dec 2026 11:31:12 GMT",
+      "published": "Fri, 11 Dec 2026 11:30:47 GMT",
       "query": "best cash back credit cards"
     },
     {
@@ -118,17 +118,17 @@
       "query": "best brokerage account"
     },
     {
-      "title": "Best Brokerage Account Bonuses for 2026: Cash Rewards, Free Stock, and Matches - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2dGRklaNnRKS2hNWHN3MU5NMk9LT0RmSklnSm5odk1uSnAzMlBrSlJQOU1hZkc1SnlKdGpjdk9SaVBjaGhkd1hlZ0lGcnBCOEV0S1Y4WDdERWs0TDlYcm53VVE0WWRaYi1vUzRxeDdsTjF4cVg2LUZKU1cyUXV4WQ?oc=5",
-      "source": "The Motley Fool",
-      "published": "Fri, 04 Dec 2026 20:48:50 GMT",
-      "query": "best brokerage account"
-    },
-    {
       "title": "Best Brokerage Accounts for Online Investing and Stock Trading in 2026 - NerdWallet",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPODRrS2dhakhPWjRMbnJSdm5kbUFJV1R2cVp1NEZadVJYZHcyS1pleU02b2xCdWdNS0FiLXppTFpEQzl2QWxmRlV0NnVzbUNrOG5QM2NGVnppY0xCV096Uy1RR0VmOHluSEdTSGxJQ3J0UlR6a0wzRm93d0g5djQ?oc=5",
       "source": "NerdWallet",
       "published": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "query": "best brokerage account"
+    },
+    {
+      "title": "Best Brokerage Account Bonuses for 2026: Cash Rewards, Free Stock, and Matches - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2dGRklaNnRKS2hNWHN3MU5NMk9LT0RmSklnSm5odk1uSnAzMlBrSlJQOU1hZkc1SnlKdGpjdk9SaVBjaGhkd1hlZ0lGcnBCOEV0S1Y4WDdERWs0TDlYcm53VVE0WWRaYi1vUzRxeDdsTjF4cVg2LUZKU1cyUXV4WQ?oc=5",
+      "source": "The Motley Fool",
+      "published": "Fri, 04 Dec 2026 20:48:50 GMT",
       "query": "best brokerage account"
     },
     {
@@ -146,10 +146,10 @@
       "query": "best brokerage account"
     },
     {
-      "title": "The Best Brokerage Sign-up Bonuses Right Now - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0ZTcXpDb1R0T0I2enVBclJTVm1FUTY4VG94M0RDZS0xM1BVMUtyRjRjUWJsWFRQOVEzaHQ3RFMzZVdUX01QdkVmbHhUdmRXVFJ4YnBaZGNnQWZpbkFGdDhBRXIwbGFZNWtTTDZqSk03SWs5TVo4TnlzS0s1SlZ0bGI0T2w3clkyd1E?oc=5",
+      "title": "Best Brokers for Beginner Investors: Top Picks for 2026 - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GQU15RGlFVGZWSWZWSFZTZERxVkZpX3I4c2FLVUtDclpDZFNCRmdaY1djLXRRMXZXcGNnMjJ3OVlCNnBjUmhiUEJkTTZuMlM0QnBLQ1BVZnR6ellwaFZoeUFudlVTTmozcVpiNGFfbHkxc3ktVGM0bkln?oc=5",
       "source": "NerdWallet",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
       "query": "best brokerage account"
     },
     {
@@ -163,7 +163,7 @@
       "title": "Best UK Online Brokers In 2026 - Forbes",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSNVdUUjltcjZsdTVSSkRrdU5zemdIbkRCY0ZXLTloZVJ3R1dqdXFwUENISjN4QzZyQWtqcWhUZHdkVkhLS3lOYW9qRVkxNmRDM0oycnlteWZsTFhXRlNqdXk2ZDNELVh3clJ1NjI2eHh1SDEw?oc=5",
       "source": "Forbes",
-      "published": "Tue, 01 Dec 2026 23:18:00 GMT",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
       "query": "best brokerage account"
     },
     {
@@ -181,13 +181,6 @@
       "query": "best online broker 2026"
     },
     {
-      "title": "Best Brokers for Beginner Investors: Top Picks for 2026 - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GQU15RGlFVGZWSWZWSFZTZERxVkZpX3I4c2FLVUtDclpDZFNCRmdaY1djLXRRMXZXcGNnMjJ3OVlCNnBjUmhiUEJkTTZuMlM0QnBLQ1BVZnR6ellwaFZoeUFudlVTTmozcVpiNGFfbHkxc3ktVGM0bkln?oc=5",
-      "source": "NerdWallet",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "query": "best online broker 2026"
-    },
-    {
       "title": "The Best Online Brokerages of November 2026: No Account Minimums and $0 Trades - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXQzS1VUY0xLVi1fUlhYd21GMlZmS1dpTThkQlRCc2dPWVFwOE1iWXF5T2w3eVVxT2xzY1BJTU44aGp2Zjd4WDlUbmhNdlVNeUNYVWstZ1RHbHN3bngyMHR3Q0dVSk0yZEdtZjVLSjhYanhDelNhLXRlcU1Pc0cwNjRBdFpSV1dhMGc?oc=5",
       "source": "The Motley Fool",
@@ -195,9 +188,9 @@
       "query": "best online broker 2026"
     },
     {
-      "title": "Best Brokerage Accounts in 2026 - SmartAsset",
+      "title": "Best Brokerage Accounts in 2026 - SmartAsset.com",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RQmZSSDZ1c0tzY1ltcHFYdFhYQ0dRV3hYREhuQW9IbVJLSUFNM1ZhNEJzOTk5eWZnNG51SHpBLWF5OE4yUzhkbTBDQWtTWUFRNlYwcVJ4WlJsb2NRVEZtbHYxc3UyZUk?oc=5",
-      "source": "SmartAsset",
+      "source": "SmartAsset.com",
       "published": "Fri, 23 Oct 2026 07:00:00 GMT",
       "query": "best online broker 2026"
     },
