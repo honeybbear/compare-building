@@ -1118,7 +1118,27 @@
       "sources": [
         "americanexpress.com (Marriott Bonvoy Brilliant American Express Card page, verified Dec 11, 2026)"
       ]
+    },
+    {
+      "annual_fee": "$250",
+      "best_for": [
+        "hotel points",
+        "marriott",
+        "gold elite status",
+        "free night award",
+        "dining",
+        "groceries"
+      ],
+      "id": "marriott-bonvoy-bevy-amex",
+      "issuer": "American Express",
+      "last_verified": "2026-12-12",
+      "name": "Marriott Bonvoy Bevy American Express Card",
+      "note": "Marriott's mid-tier co-brand (American Express), sitting between the $95 Marriott Bonvoy Boundless (Chase) and the $650 Marriott Bonvoy Brilliant (Amex) already in the catalog. The $250 fee buys complimentary Marriott Bonvoy Gold Elite status, 15 Elite Night Credits each calendar year, and 1,000 bonus points per paid eligible stay booked directly with Marriott. The honest catch: there is no automatic annual Free Night Award -- you only earn one (at or under 50,000 points) after spending $15,000 on eligible purchases in a calendar year -- and Amex states plainly the card has no lounge access. Occasional Marriott guests are better served by the $95 Boundless; heavy Marriott spenders who want Platinum Elite and an automatic 85,000-point free night should compare the $650 Brilliant. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "6X points on eligible purchases at hotels participating in Marriott Bonvoy; 4X points at restaurants worldwide and U.S. supermarkets (on up to $15,000 in combined purchases per calendar year, then 2X); 2X points on all other eligible purchases. 1,000 bonus points per paid eligible stay booked directly with Marriott; complimentary Gold Elite status; 15 Elite Night Credits each calendar year; 1 Free Night Award (at or under 50,000 points) after $15,000 in eligible purchases in a calendar year; no foreign transaction fees; no lounge access.",
+      "sources": [
+        "americanexpress.com (Marriott Bonvoy Bevy American Express Card page, verified Dec 12, 2026)"
+      ]
     }
   ],
-  "last_verified": "2026-12-11"
+  "last_verified": "2026-12-12"
 }
