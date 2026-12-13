@@ -1138,7 +1138,27 @@
       "sources": [
         "americanexpress.com (Marriott Bonvoy Bevy American Express Card page, verified Dec 12, 2026)"
       ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "hotel points",
+        "marriott",
+        "no annual fee",
+        "silver elite status",
+        "groceries"
+      ],
+      "id": "marriott-bonvoy-bold",
+      "issuer": "Chase",
+      "last_verified": "2026-12-13",
+      "name": "Marriott Bonvoy Bold Credit Card",
+      "note": "Marriott's no-annual-fee co-brand (Chase), completing the personal Marriott set in the catalog alongside the $95 Boundless (Chase), $250 Bevy (Amex), and $650 Brilliant (Amex). With no fee to earn back, it suits occasional Marriott guests who want automatic Silver Elite status and 5 Elite Night Credits a year for free. The honest catch: Chase's page lists no anniversary Free Night Award -- that is the $95 Boundless's job -- and at 3X at Marriott hotels and 1X on most other purchases it earns well below the paid Marriott cards, so anyone staying at Marriott more than a few nights a year should compare the Boundless. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "3X points for every $1 spent at hotels participating in Marriott Bonvoy (up to 14X total with member earn and Silver Elite bonus); 2X points at grocery stores, on rideshare and select food delivery, and on select streaming and internet, cable, and phone services; 1X point on all other purchases. Automatic Silver Elite Status; 5 Elite Night Credits each calendar year; no annual fee; no foreign transaction fees.",
+      "sources": [
+        "creditcards.chase.com (Marriott Bonvoy Bold Credit Card page, verified Dec 13, 2026)",
+        "marriott.com (Marriott Bonvoy credit cards from Chase comparison, Dec 2026)"
+      ]
     }
   ],
-  "last_verified": "2026-12-12"
+  "last_verified": "2026-12-13"
 }
