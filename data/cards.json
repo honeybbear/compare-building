@@ -1158,7 +1158,28 @@
         "creditcards.chase.com (Marriott Bonvoy Bold Credit Card page, verified Dec 13, 2026)",
         "marriott.com (Marriott Bonvoy credit cards from Chase comparison, Dec 2026)"
       ]
+    },
+    {
+      "annual_fee": "$250",
+      "best_for": [
+        "hotel points",
+        "marriott",
+        "gold elite status",
+        "free night award",
+        "dining",
+        "groceries"
+      ],
+      "id": "marriott-bonvoy-bountiful",
+      "issuer": "Chase",
+      "last_verified": "2026-12-14",
+      "name": "Marriott Bonvoy Bountiful Credit Card",
+      "note": "Chase's mid-tier Marriott co-brand and the near-twin of the $250 Marriott Bonvoy Bevy (Amex) already in the catalog -- same headline earn, Gold Elite status, and 15 Elite Night Credits, different issuer. It is easy to miss: Marriott's own card comparison lists four personal cards and does not show the Bountiful, but Chase's live page offers it to new cardmembers. The honest catch is the same as the Bevy's: there is no automatic annual Free Night Award -- you only earn one (up to 50,000 points) after $15,000 in spend in a calendar year -- so anyone who will not put $15,000 on it should compare the $95 Boundless, whose free night does not require that spend. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "6X points for every $1 spent at hotels participating in Marriott Bonvoy (up to 18.5X total with member earn and Gold Elite bonus); 4X points on the first $15,000 in combined purchases annually at grocery stores and dining; 2X points on all other purchases. 1,000 bonus points per eligible Marriott Bonvoy stay; automatic Gold Elite Status; 15 Elite Night Credits each calendar year; 1 Free Night Award (up to 50,000 points) after $15,000 in spend in a calendar year; no foreign transaction fees.",
+      "sources": [
+        "creditcards.chase.com (Marriott Bonvoy Bountiful Credit Card page, verified Dec 14, 2026)",
+        "nerdwallet.com (Best Marriott Bonvoy Credit Cards of December 2026, $250 annual fee)"
+      ]
     }
   ],
-  "last_verified": "2026-12-13"
+  "last_verified": "2026-12-14"
 }
