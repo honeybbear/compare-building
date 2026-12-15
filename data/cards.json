@@ -1179,7 +1179,27 @@
         "creditcards.chase.com (Marriott Bonvoy Bountiful Credit Card page, verified Dec 14, 2026)",
         "nerdwallet.com (Best Marriott Bonvoy Credit Cards of December 2026, $250 annual fee)"
       ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "hotel points",
+        "ihg",
+        "no annual fee",
+        "silver elite status",
+        "groceries"
+      ],
+      "id": "ihg-one-rewards",
+      "issuer": "Chase",
+      "last_verified": "2026-12-15",
+      "name": "IHG One Rewards Credit Card",
+      "note": "Chase's no-annual-fee IHG co-brand, completing the personal IHG set in the catalog alongside the $150 IHG One Rewards Premier and the $350 Premier Select. With no fee to earn back, it suits occasional IHG guests who want automatic Silver Elite status and 5 Elite Night Credits a year for free. The honest catch: there is no automatic annual free night, and the 4th Reward Night Free benefit changes in 2027 -- Chase states that starting in 2027 you must spend $5,000 in a calendar year to unlock it for the remainder of that year and the next -- so heavy IHG guests should compare the Premier cards. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "5X points with this card on stays at IHG Hotels and Resorts (up to 17X total with IHG One Rewards member earn and Silver Elite bonus); 3X points on dining, gas stations, and grocery stores; 2X points on all other purchases. Automatic Silver Elite Status; 5 Elite Night Credits on account opening and at the start of each calendar year; 10,000 bonus points after $15,000 in purchases each calendar year; no annual fee.",
+      "sources": [
+        "creditcards.chase.com (IHG One Rewards Credit Card page, verified Dec 15, 2026)",
+        "ihg.com (IHG One Rewards cardmembers hub, $0 annual fee)"
+      ]
     }
   ],
-  "last_verified": "2026-12-14"
+  "last_verified": "2026-12-15"
 }
