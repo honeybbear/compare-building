@@ -1199,7 +1199,27 @@
         "creditcards.chase.com (IHG One Rewards Credit Card page, verified Dec 15, 2026)",
         "ihg.com (IHG One Rewards cardmembers hub, $0 annual fee)"
       ]
+    },
+    {
+      "annual_fee": "$95",
+      "best_for": [
+        "travel",
+        "hotels",
+        "airlines",
+        "dining",
+        "airline credit"
+      ],
+      "id": "wells-fargo-autograph-journey",
+      "issuer": "Wells Fargo",
+      "last_verified": "2026-12-16",
+      "name": "Wells Fargo Autograph Journey Card",
+      "note": "Wells Fargo's $95 travel tier above the $0 Autograph already in the catalog: it trades the Autograph's 3X on gas, transit, streaming and phone plans for 5X on hotels, 4X on airlines, and a $50 annual statement credit that needs a $50 minimum airline purchase -- so the fee only makes sense for someone who flies at least once a year and books hotels or flights directly. The honest catch: everyday non-travel spend earns just 1X, so it pairs poorly as a sole card, and Wells Fargo lists no lounge access on its product page. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "5X points with hotels; 4X points with airlines; 3X points on other travel and restaurants; 1X points on other purchases. $50 annual statement credit with a $50 minimum airline purchase; no foreign transaction fee; points transfer to select travel loyalty programs.",
+      "sources": [
+        "creditcards.wellsfargo.com (Autograph Journey Card page, verified Dec 16, 2026: $95 annual fee, 3X restaurants/other travel, $50 airline statement credit, no foreign transaction fee)",
+        "creditcards.wellsfargo.com (Wells Fargo credit cards listing, Dec 2026: 5X hotels, 4X airlines, 3X other travel and restaurants, 1X other)"
+      ]
     }
   ],
-  "last_verified": "2026-12-15"
+  "last_verified": "2026-12-16"
 }
