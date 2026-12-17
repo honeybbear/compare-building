@@ -1219,7 +1219,26 @@
         "creditcards.wellsfargo.com (Autograph Journey Card page, verified Dec 16, 2026: $95 annual fee, 3X restaurants/other travel, $50 airline statement credit, no foreign transaction fee)",
         "creditcards.wellsfargo.com (Wells Fargo credit cards listing, Dec 2026: 5X hotels, 4X airlines, 3X other travel and restaurants, 1X other)"
       ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "airline miles",
+        "united",
+        "no annual fee",
+        "gas",
+        "transit"
+      ],
+      "id": "united-gateway-card",
+      "issuer": "Chase",
+      "last_verified": "2026-12-17",
+      "name": "United Gateway Card",
+      "note": "Chase's no-annual-fee United co-brand, completing the personal United set in the catalog alongside the $150 Explorer, $350 Quest, and $695 Club. With no fee to earn back, it suits occasional United flyers who want to keep earning MileagePlus miles for free. The honest catch: the headline 5x on United flights is a total that includes 3x MileagePlus member miles on the fare -- the card itself earns 2x -- and the two checked bags are not automatic: Chase requires $10,000 in calendar-year spend to unlock them (along with 10% or more off flights booked with miles), so anyone who checks bags on United even twice a year should compare the Explorer, whose first checked bag needs no spend threshold. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "5x total miles on eligible United flights (3x MileagePlus member miles on the primary cardmember's fare plus 2x on the entire United purchase with the card; Basic Economy earns differently); 2x miles on all other eligible United purchases, at gas stations, and on local transit and commuting; 1x mile on all other purchases. After $10,000 in calendar-year spend: 2 first standard checked bags on United-operated flights and 10% or more off United flights booked with miles. 25% back as a statement credit on United inflight food, beverages and Wi-Fi and Club premium drinks; no annual fee; no foreign transaction fees.",
+      "sources": [
+        "creditcards.chase.com (United Gateway Card page, verified Dec 17, 2026: no annual fee, 5x total / 2x card miles on United flights, 2x gas and transit, checked bags and award discount after $10,000 calendar-year spend, no foreign transaction fees)"
+      ]
     }
   ],
-  "last_verified": "2026-12-16"
+  "last_verified": "2026-12-17"
 }
