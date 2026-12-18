@@ -1238,7 +1238,25 @@
       "sources": [
         "creditcards.chase.com (United Gateway Card page, verified Dec 17, 2026: no annual fee, 5x total / 2x card miles on United flights, 2x gas and transit, checked bags and award discount after $10,000 calendar-year spend, no foreign transaction fees)"
       ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "airline miles",
+        "american airlines",
+        "no annual fee",
+        "groceries"
+      ],
+      "id": "citi-aadvantage-mileup",
+      "issuer": "Citi",
+      "last_verified": "2026-12-18",
+      "name": "American Airlines AAdvantage MileUp Card",
+      "note": "Citi's no-annual-fee American Airlines co-brand, sitting below the $99 ($0 first year) Platinum Select and the $595 Executive already in the catalog. With no fee to earn back, it suits occasional American flyers who want to keep earning AAdvantage miles and Loyalty Points for free, and its 2x grocery category is unusual for an airline card. The honest catch, stated plainly in Citi's own FAQ: the first checked bag is not free, there is no lounge access, and preferred boarding is not included -- so anyone who checks a bag on American even a couple of times a year should compare the Platinum Select, whose first checked bag is included. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "2 AAdvantage miles per $1 on eligible American Airlines purchases and at grocery stores, including grocery delivery services; 1 mile per $1 on all other purchases. Earn 1 Loyalty Point for every 1 eligible AAdvantage mile earned from purchases; no maximum miles that can be accumulated with the card; 25% savings on inflight food and beverage purchases on American Airlines flights; no annual fee.",
+      "sources": [
+        "citi.com (American Airlines AAdvantage MileUp Card page, verified Dec 18, 2026: no annual fee, 2 miles per $1 on eligible American purchases and at grocery stores including delivery, 1 mile per $1 elsewhere, 1 Loyalty Point per eligible mile, 25% inflight food and beverage savings, first checked bag not free, no lounge access, no preferred boarding)"
+      ]
     }
   ],
-  "last_verified": "2026-12-17"
+  "last_verified": "2026-12-18"
 }
