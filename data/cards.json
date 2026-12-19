@@ -1256,7 +1256,27 @@
       "sources": [
         "citi.com (American Airlines AAdvantage MileUp Card page, verified Dec 18, 2026: no annual fee, 2 miles per $1 on eligible American purchases and at grocery stores including delivery, 1 mile per $1 elsewhere, 1 Loyalty Point per eligible mile, 25% inflight food and beverage savings, first checked bag not free, no lounge access, no preferred boarding)"
       ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "airline points",
+        "jetblue",
+        "no annual fee",
+        "groceries",
+        "dining"
+      ],
+      "id": "barclays-jetblue",
+      "issuer": "Barclays",
+      "last_verified": "2026-12-19",
+      "name": "JetBlue Card",
+      "note": "Barclays' no-annual-fee JetBlue co-brand, sitting below the $99 JetBlue Plus already in the catalog. With no fee to earn back, it suits occasional JetBlue flyers who want to keep earning TrueBlue points for free, and its 2x restaurant and grocery categories are solid for an airline card. The honest catch: there is no free checked bag, no anniversary points, and no points back on award flights -- so anyone who checks a bag on JetBlue even once a year should compare the Plus, whose first checked bag (for the cardmember and up to three companions) can cover its $99 fee on one round trip. Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
+      "rewards_summary": "3X TrueBlue points on eligible JetBlue purchases; 2X points at restaurants and eligible grocery stores; 1X points on all other purchases. 50% savings on eligible inflight food and beverage purchases on JetBlue-operated flights; points do not expire; no annual fee; no foreign transaction fees.",
+      "sources": [
+        "cards.barclaycardus.com (JetBlue Card page, verified Dec 19, 2026: $0 annual fee, 3X eligible JetBlue purchases, 2X restaurants and eligible grocery stores, 1X other purchases, 50% eligible inflight savings, foreign transaction fee 0%)",
+        "nerdwallet.com (JetBlue Card Review, checked Dec 19, 2026: $0 annual fee, no free checked bags, no anniversary bonus, no redemption bonus; JetBlue Plus $99 with first checked bag free for cardmember and up to three companions)"
+      ]
     }
   ],
-  "last_verified": "2026-12-18"
+  "last_verified": "2026-12-19"
 }
