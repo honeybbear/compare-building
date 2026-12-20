@@ -1276,7 +1276,25 @@
         "cards.barclaycardus.com (JetBlue Card page, verified Dec 19, 2026: $0 annual fee, 3X eligible JetBlue purchases, 2X restaurants and eligible grocery stores, 1X other purchases, 50% eligible inflight savings, foreign transaction fee 0%)",
         "nerdwallet.com (JetBlue Card Review, checked Dec 19, 2026: $0 annual fee, no free checked bags, no anniversary bonus, no redemption bonus; JetBlue Plus $99 with first checked bag free for cardmember and up to three companions)"
       ]
+    },
+    {
+      "annual_fee": "$0",
+      "best_for": [
+        "0% intro APR",
+        "balance transfer",
+        "no annual fee"
+      ],
+      "id": "citi-diamond-preferred",
+      "issuer": "Citi",
+      "last_verified": "2026-12-20",
+      "name": "Citi Diamond Preferred Card",
+      "note": "The catalog's second balance-transfer specialist, next to the Wells Fargo Reflect. Both give 21 months at 0% on transferred balances, but the trade-offs differ: Diamond Preferred charges a lower 3% intro transfer fee (Reflect: 5%) while its 0% purchase window is only 12 months (Reflect: 21). So Diamond Preferred is the cheaper way to move existing debt you plan to clear, and Reflect is better if you also need interest-free time on new purchases. The honest catch, stated in Citi's own FAQ: it earns no rewards at all, transfers must be completed in the first 4 months, and anything left after month 21 jumps to the regular variable APR -- the card only pays off if the balance is gone before then. Verify current terms on the issuer's site before applying.",
+      "rewards_summary": "No rewards. 0% intro APR for 21 months from account opening on balance transfers completed within the first 4 months, and 0% intro APR for 12 months on purchases; then 16.74%-27.49% variable APR based on creditworthiness. Intro balance transfer fee 3% ($5 minimum) on transfers completed within the first 4 months, then 5% ($5 minimum). No annual fee; 3% fee for foreign purchases; free access to FICO Score.",
+      "sources": [
+        "citi.com (Citi Diamond Preferred Credit Card page, verified Dec 20, 2026: $0 annual fee, 0% intro APR 21 months on balance transfers completed in first 4 months, 0% intro APR 12 months on purchases, then 16.74%-27.49% variable APR, intro balance transfer fee 3% ($5 minimum) then 5% ($5 minimum), 3% foreign purchase fee, no rewards per Citi FAQ)",
+        "nerdwallet.com (Citi Diamond Preferred Review, checked Dec 20, 2026: $0 annual fee, no rewards, 0% intro APR 12 months purchases / 21 months balance transfers, intro transfer fee 3% then 5%)"
+      ]
     }
   ],
-  "last_verified": "2026-12-19"
+  "last_verified": "2026-12-20"
 }
