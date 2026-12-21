@@ -575,11 +575,12 @@
       ],
       "id": "wells-fargo-reflect",
       "issuer": "Wells Fargo",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-21",
       "name": "Wells Fargo Reflect Card",
       "note": "First 0%-intro-APR specialist in the catalog and the longest intro window of any card listed (21 months). The Motley Fool's top 0% intro APR pick for November 2026. It earns no rewards and charges a 5% balance-transfer fee, so it only pays off if the balance is cleared before month 21. Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "0% intro APR for 21 months from account opening on purchases and on qualifying balance transfers (transfers must be made within 120 days of opening); then 17.74%, 24.24% or 28.49% variable APR. Balance-transfer fee 5% ($5 minimum). Up to $600 cell-phone protection per claim ($25 deductible, max 2 claims per 12 months) when the phone bill is paid with the card. No rewards; 3% foreign transaction fee.",
+      "rewards_summary": "0% intro APR for 21 months from account opening on purchases and on qualifying balance transfers (transfers must be made within 120 days of opening); then 17.99%, 24.49% or 28.74% variable APR. Balance-transfer fee 5% ($5 minimum). Up to $600 cell-phone protection per claim ($25 deductible, max 2 claims per 12 months) when the phone bill is paid with the card. No rewards; 3% foreign transaction fee.",
       "sources": [
+        "wellsfargo.com (Reflect Visa Card Terms and Conditions, verified Dec 21, 2026: 0% intro APR 21 months on purchases and qualifying balance transfers requested within 120 days, then 17.99%/24.49%/28.74% variable APR, balance-transfer fee 5% ($5 minimum), no annual fee, 3% foreign transaction fee; rates stated correct as of December 2026)",
         "creditcards.wellsfargo.com (Reflect Visa Credit Card, issuer page)",
         "fool.com (Our Top 0% Intro APR Card of November 2026, 2026-11-14)",
         "wsj.com/buyside (Best 0% APR Credit Cards of November 2026)"
@@ -1296,5 +1297,5 @@
       ]
     }
   ],
-  "last_verified": "2026-12-20"
+  "last_verified": "2026-12-21"
 }
