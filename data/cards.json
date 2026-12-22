@@ -23,9 +23,14 @@
       ],
       "id": "wells-fargo-active-cash",
       "issuer": "Wells Fargo",
+      "last_verified": "2026-12-22",
       "name": "Wells Fargo Active Cash",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "2% cash back on all purchases."
+      "note": "Flat-rate simplicity done right: the full 2% is earned on purchases, unlike the Citi Double Cash's 1%-when-you-buy, 1%-as-you-pay split, and its 0% intro APR covers new purchases as well as balance transfers. The honest catch: a 3% foreign transaction fee makes it a net loser abroad, and the $100 welcome bonus is smaller than Double Cash's $200 (though it needs only $500 of spend). Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/flat-2-percent-cash-back.html.",
+      "rewards_summary": "Unlimited 2% cash rewards on purchases, no categories to track and no caps; rewards do not expire while the account is open. 0% intro APR for 12 months from account opening on purchases and qualifying balance transfers made within 120 days (intro transfer fee 3%, $5 minimum, then up to 5%). Cell-phone protection up to $600 against damage or theft ($25 deductible) when the phone bill is paid with the card. No annual fee; 3% foreign transaction fee.",
+      "sources": [
+        "creditcards.wellsfargo.com (Active Cash Credit Card page, verified Dec 22, 2026: unlimited 2% cash rewards on purchases, $100 bonus after $500 in purchases in first 3 months, 0% intro APR 12 months on purchases and qualifying balance transfers within 120 days then 18.99%/24.99%/28.99% variable, rewards do not expire while account open, cell-phone protection up to $600 with $25 deductible)",
+        "wellsfargo.com (Active Cash terms, verified Dec 22, 2026: annual fee none, intro balance-transfer fee 3% ($5 minimum) for 120 days then up to 5%, 3% foreign transaction fee, rates correct as of December 2026)"
+      ]
     },
     {
       "annual_fee": "$0",
@@ -36,9 +41,13 @@
       ],
       "id": "citi-double-cash",
       "issuer": "Citi",
+      "last_verified": "2026-12-22",
       "name": "Citi Double Cash",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "2% cash back on all purchases (1% when you buy, 1% when you pay)."
+      "note": "The other flat-2% card, with a split personality: 1% when you buy and 1% as you pay, so the second half only arrives as the bill is paid down (Citi requires at least the minimum payment on time to earn). It beats the Wells Fargo Active Cash on welcome bonus ($200 vs $100, on $1,500 vs $500 of spend) and balance-transfer window (18 vs 12 months at 0%), but its intro APR does not apply to purchases. The honest catch: a 3% foreign purchase fee, and carrying a balance costs far more in interest than the 2% earns. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/flat-2-percent-cash-back.html.",
+      "rewards_summary": "Unlimited 2% cash back on purchases: 1% when you buy, 1% as you pay, with no category enrollment, caps, or annual fee; cash back is earned as ThankYou Points, redeemable as statement credit or direct deposit with no minimum (check by mail from $5). Additional 3% on hotels, car rentals and attractions booked through Citi Travel (5% total). 0% intro APR for 18 months on balance transfers completed within the first 4 months (intro transfer fee 3%, $5 minimum, then 5%); intro APR does not apply to purchases. 3% fee for foreign purchases; free access to FICO Score.",
+      "sources": [
+        "citi.com (Citi Double Cash Credit Card page, verified Dec 22, 2026: unlimited 2% cash back 1% when you buy / 1% as you pay, no category enrollment, caps or annual fee, $200 bonus after $1,500 in purchases in first 6 months, 0% intro APR 18 months on balance transfers completed within first 4 months with intro APR not applying to purchases, intro transfer fee 3% ($5 minimum) then 5%, 3% foreign purchase fee, additional 3% via Citi Travel, ThankYou Points redemption with no minimum for statement credit or direct deposit)"
+      ]
     },
     {
       "annual_fee": "$0",
