@@ -1,10 +1,17 @@
 {
-  "fetched_at": "2026-12-23T13:20:01Z",
+  "fetched_at": "2026-12-23T14:44:44Z",
   "sources": [
     "Google News RSS",
     "Hacker News API"
   ],
   "topics": [
+    {
+      "title": "Our biggest travel mistakes of the year — 2026 edition - The Points Guy",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14OHVtZHM2STZubkduU3ljM19WZjRrX2pmcnJiU21iQ0ljX3dnUmQ4X1JFeUpmQzdhQ2QzclhnVjFPMWdNV2s3cW5CUURTTDJfbWw0RTBPTFRwaUJZNWRJ?oc=5",
+      "source": "The Points Guy",
+      "published": "Wed, 23 Dec 2026 14:32:45 GMT",
+      "query": "best credit cards 2026"
+    },
     {
       "title": "Earn 3% Back on Your Biggest Expenses: Best Business Credit Cards This Week, Dec. 20, 2026 - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXRlb25wYmJ2b1VSaU9fMEh5c1R2VHk2SUxjSGJuLXZNTGdpbG15eHpqeV81UXFld3RhOXNGTXEtdnVTdUNoQU5nbTlVZmRsdGhscVVGSXJuUkdqbkpzeUdCb18yVTU5Nm5Gb21BWnRqUXZrZk5hVS0tWi1hR0pZZmFrUkdra3VMcDAzeWE1dURtVEJIWDVnR3FCYw?oc=5",
@@ -13,17 +20,17 @@
       "query": "best credit cards 2026"
     },
     {
+      "title": "Best CD rates today, Wednesday, December 23, 2026: Earn up to 4.80% APY - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTmdMUWR6SURRUkQtRnlpMThnZnM0azBMakJhOG1Fa3N5VkFLdkdNQzUwVVlISllrVTRhSURiMVZwcFZLbXRaTjhwTEJzb1l3a3RHNkhJUjdsUjByUWk0MW9naERwWmJRZTl6YXlOS0wwTi1IanU5LU05Y3puUGVEQ1pkVzZxWS1vd3c4Z1p5Q1gyYW90eFhQRVdGbHNCdnUyeWMzaGJCWjRqMUQ2NVZuaFdLMVB0VFFoajhVMXQ3cTJUVnJGdDB4SC1DcHRKQjVCaGJGV0VB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "query": "best credit cards 2026"
+    },
+    {
       "title": "Best Credit Cards For 2027 - Forbes",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BZ2p2Wk13VWVvTEo2NDVINWRLMFhHQ3lhcE13bnlULUgxbUlNMDdKV05QeVdkRnNXLW9CNHk2cVJZcFk1bnFCTU5Lc3gtdXNwbmxhVUJ1UVJEUXVNazhSTUpFTUZEZFh0T3VvNjFwNzJkTW5ibVE?oc=5",
       "source": "Forbes",
       "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "query": "best credit cards 2026"
-    },
-    {
-      "title": "The best time to apply for these popular Capital One credit cards based on offer history - The Points Guy",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LWmFBOHF1X1poaXdzQlhtaGRvX0NnYkFZUjNsYkdydDkxdENTYzRJYVJ4VVVoUGRIWkZJT2NyTW5LVWhZd0syelcxVTR5cXdQTmpvbVpqbzdsN3BTRVF2UW5HMEtOenBNUG9SQV9CUDVlbHZFS3FwaA?oc=5",
-      "source": "The Points Guy",
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
       "query": "best credit cards 2026"
     },
     {
@@ -41,45 +48,31 @@
       "query": "best credit cards 2026"
     },
     {
-      "title": "Best CD rates today, Wednesday, December 23, 2026: Earn up to 4.80% APY - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTmdMUWR6SURRUkQtRnlpMThnZnM0azBMakJhOG1Fa3N5VkFLdkdNQzUwVVlISllrVTRhSURiMVZwcFZLbXRaTjhwTEJzb1l3a3RHNkhJUjdsUjByUWk0MW9naERwWmJRZTl6YXlOS0wwTi1IanU5LU05Y3puUGVEQ1pkVzZxWS1vd3c4Z1p5Q1gyYW90eFhQRVdGbHNCdnUyeWMzaGJCWjRqMUQ2NVZuaFdLMVB0VFFoajhVMXQ3cTJUVnJGdDB4SC1DcHRKQjVCaGJGV0VB?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "title": "The Best Metal Credit Cards - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zc0pyNHpYTVdWQktVZXNway1jTWtwS0xLT3B2SGp1Zm5HalZRbEdiNkNqTFlvd01melloSDNPVFktZGFEOFBPZ1VKUGdEaFJ0bkg3MTFfUHFnTmtaQUtIVy1oZjlCR2xULUdvWmllNmdEbXhOd2ZuRQ?oc=5",
+      "source": "NerdWallet",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
       "query": "best credit cards 2026"
     },
     {
-      "title": "Longest 0% Intro APR Credit Cards This Week, Dec. 20, 2026: Get Ahead of Holiday Bills With up to 21 Months Interest-Free - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09hU05ZQ2pFVnptV1NvbDFUMExKUGxJZ3ZRNmg2c1VQUnFCZnNPVFllVmpQTmFUR1NIUV9YTUlCbUhLU1dqcmIyTWFIdDhGWUpPX1NidkVBdUdhUzFGUm5hQS1uTERDRXlBYzhZSmlJTktZeFR1cm1CVExlNGVWQTY0bzFuOGJubHgxMWNwNjJrM2JBMHBUWGdMSlc1djY3d3dlU1QxMA?oc=5",
-      "source": "The Motley Fool",
-      "published": "Sun, 20 Dec 2026 10:38:26 GMT",
-      "query": "best credit cards 2026"
-    },
-    {
-      "title": "7 credit cards to consider opening before 2027 - The Points Guy",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2dMRzF1SHdkNktfMFo1Rm1QbVZNRkxlN1YzSnNwVWVFV0pQQ250ZGNVYzdvcTZ4c3FLWl9aWEVFYlpjUVlyYXl5UTFOTTd6SnFydE1lUS1MRl9aUmtTQTNDcU1PcklzSjdxd3JPN3JLU1dOTDZ2S0Z3aHU1TlRlZjl6czVxdw?oc=5",
+      "title": "The best time to apply for these popular Capital One credit cards based on offer history - The Points Guy",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LWmFBOHF1X1poaXdzQlhtaGRvX0NnYkFZUjNsYkdydDkxdENTYzRJYVJ4VVVoUGRIWkZJT2NyTW5LVWhZd0syelcxVTR5cXdQTmpvbVpqbzdsN3BTRVF2UW5HMEtOenBNUG9SQV9CUDVlbHZFS3FwaA?oc=5",
       "source": "The Points Guy",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
       "query": "best credit cards 2026"
+    },
+    {
+      "title": "Earn unlimited cash back on all your purchases with the Bank of America® Unlimited Cash Rewards credit card - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUlGYTJld0ZLVkREa0g2Ql9vbncxQ3hYdURUelRrS0JBVkRqaTRDQ3drV19ENFFGeE51eDlJcWRpdWdodGluMmJfZWFVaGVmdklHblVVWG5UaVh2RGN5ZmkwWjFKc0YzV1pQa3hBYlpKUlBiNGt2TzF1allHdUx6eDU3Nk9sbi1hdzg5UjdoNNIBlAFBVV95cUxOclVVMmZiQ3Fzd3dOckRPRW1XQnlLcEpsOGI0UmxPb1hUaE5BV2NXWlNydU1PSlhIVnVMT05sTDU0Y0l0MGNNcFptWGFfM0FZYk1lbExjcXo5Nk4zR3VzSHY4TkdEOGNaU0dPMncycENFQmU5bWRnSXBMTnByS1gyeGdGRVZseERybTZrZEQtQkNfTlVl?oc=5",
+      "source": "CNBC",
+      "published": "Wed, 23 Dec 2026 13:47:41 GMT",
+      "query": "best cash back credit cards"
     },
     {
       "title": "Best Cash Back Credit Cards For 2027 - Forbes",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR3VrWE1Ba2hJMU40TWZVaGJTOGw0MHJiWFYycnVnQ2dreG51ZVJ0YW10NFZPbGN5Z0tGNEIwUE5iQWpHQ3pMU0ZHdVdzbTZsbC1vZ0tXam5VYktMSjJqYlNHUDQwd0JvUk1xV0h3N3djYk40QmZEMGxlUWRHNVVMMDhXMA?oc=5",
       "source": "Forbes",
       "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "query": "best cash back credit cards"
-    },
-    {
-      "title": "How to Choose a Rewards Credit Card - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CVjJIN043NjhIb2d2dEZmdWc4Sld3aUJQbFE5am1zaHN4UmlROXJLZlF5b05acFhxQU5Kekc1ZGg4bFJpeTdPczNHUFdaYVB3VDNDMnlDc1lYMTVrcDlsTEdpZWFuYmVDRlZubzB0T0tkanhnck5UTHFfMF8?oc=5",
-      "source": "NerdWallet",
-      "published": "Mon, 21 Dec 2026 15:13:03 GMT",
-      "query": "best cash back credit cards"
-    },
-    {
-      "title": "I’ve covered credit cards for 10 years — these are my favorite cash back cards - CNN",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iT2cydFVZV0todFhCcnZTZWtJSWRhczdqVlZoaE5ablFyVVFiUi1XZFVrSEVCZk5YVmM4eGtOSlgySV9YeW5lOW5oQnFaZHplS2VLMklKZ2tybXdTbGFJSDRsM3p3c1NZUmlTV0hGOGpWZ09ubDhOR09YLUkwdw?oc=5",
-      "source": "CNN",
-      "published": "Sun, 01 Nov 2026 07:00:00 GMT",
       "query": "best cash back credit cards"
     },
     {
@@ -90,6 +83,13 @@
       "query": "best cash back credit cards"
     },
     {
+      "title": "How to Choose a Rewards Credit Card - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CVjJIN043NjhIb2d2dEZmdWc4Sld3aUJQbFE5am1zaHN4UmlROXJLZlF5b05acFhxQU5Kekc1ZGg4bFJpeTdPczNHUFdaYVB3VDNDMnlDc1lYMTVrcDlsTEdpZWFuYmVDRlZubzB0T0tkanhnck5UTHFfMF8?oc=5",
+      "source": "NerdWallet",
+      "published": "Mon, 21 Dec 2026 15:13:03 GMT",
+      "query": "best cash back credit cards"
+    },
+    {
       "title": "BankAmeriDeals: How Bank of America customers can stack extra cash back on everyday buys - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEpRb2J0dnRRWUVlOW1Bc3dJZm9RVkNvMmJEb1Q1RHlmTVdMRUpYcUtoOXZXNFB3OGFBVmNfSDFsSFBjRUQ0cUpHejJMZVFjZ3o2NTZSMW9qSEczQXVFZUtXQXludWJvXy1hVzd4Njd3emNtVVlabjRnaXJNWXBrdWNaWmpNbFVWTkZBTV84TmNWLTMwWTF5LW1RVEhkSU5S?oc=5",
       "source": "Yahoo Finance",
@@ -97,10 +97,24 @@
       "query": "best cash back credit cards"
     },
     {
-      "title": "Get 2% Back on Holiday Shopping: Best Cash Back Cards This Month, December 2026 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkZLWWJadmhvbEtIMWtVV2dYUldPYU8tbzdFaHlVdTBJTW5YaXdtel9JUFZEdWNCZ0ZDbE05TzdTb1BxTnBxWU1PQlE3R3NqTjM3X282Z2R4Uk5tTVNmY3BQS0dnbGpWV1Exc3Vpbm4ydHdwS3FYUHJ4Q0pmYURPbUlSUVZiTFk5ZUdjZUR3bEJKQlZ5?oc=5",
+      "title": "I’ve covered credit cards for 10 years — these are my favorite cash back cards - CNN",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iT2cydFVZV0todFhCcnZTZWtJSWRhczdqVlZoaE5ablFyVVFiUi1XZFVrSEVCZk5YVmM4eGtOSlgySV9YeW5lOW5oQnFaZHplS2VLMklKZ2tybXdTbGFJSDRsM3p3c1NZUmlTV0hGOGpWZ09ubDhOR09YLUkwdw?oc=5",
+      "source": "CNN",
+      "published": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "query": "best cash back credit cards"
+    },
+    {
+      "title": "Best Rewards Credit Cards For 2027 - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUZTeFVpa2xwMTctY2tqQW5qS2lYTjF5ZzZCNUpCaXI2RFhJdENIU2E1b1Y4TmVNNURFcnpVT3pYclZsaUVLOTgzU1pKRGVwdm13UGp3TW1LclVjTXEzdHVKcE40dWstUXRXVjA3SWx3WFpJdWZqUUlXTWlSczMxYg?oc=5",
+      "source": "Forbes",
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "query": "best cash back credit cards"
+    },
+    {
+      "title": "Best Chase Credit Cards of 2026: Travel, Cash Back, & More - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIbGRRdmQ4dlFoclFlQ0FPMkFjMUVFcEdQSnM5ZVhoXzV3VUswdUthUDJqT0VCbGtwVFREQkNlcnd1MHhSWldlamszUVZiSnNfTnQtVnotZ2ZwZw?oc=5",
       "source": "The Motley Fool",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "published": "Fri, 18 Dec 2026 16:52:53 GMT",
       "query": "best cash back credit cards"
     },
     {
