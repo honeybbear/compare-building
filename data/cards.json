@@ -71,9 +71,10 @@
       ],
       "id": "discover-it",
       "issuer": "Discover",
+      "last_verified": "2026-12-23",
       "name": "Discover it Cash Back",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "5% cash back in rotating quarterly categories (activation required), 1% on everything else."
+      "note": "Intro offers change often — verify current terms on the issuer's site before applying. Discover's disclosure warns some account terms change in January 2027.",
+      "rewards_summary": "5% cash back in rotating quarterly categories on up to $1,500 in combined purchases per quarter (activation required, not retroactive), 1% on everything else. New cardholders get an unlimited dollar-for-dollar Cashback Match of all cash back earned in the first year."
     },
     {
       "annual_fee": "$0",
@@ -317,10 +318,10 @@
       ],
       "id": "chase-freedom-flex",
       "issuer": "Chase",
-      "last_verified": "2026-10-20",
+      "last_verified": "2026-12-23",
       "name": "Chase Freedom Flex",
-      "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Earn 5% cash back on rotating quarterly bonus categories (up to $1,500 in combined purchases per quarter; activation required each quarter); 5% cash back on travel booked through Chase Travel; 3% cash back on dining and drugstore purchases; 1% cash back on all other purchases. No foreign transaction fees (removed 2026). Rewards are Chase Ultimate Rewards points redeemable as cash back."
+      "note": "Intro offers change often — verify current terms on the issuer's site before applying.",
+      "rewards_summary": "Earn 5% cash back on rotating quarterly bonus categories (up to $1,500 in combined purchases per quarter; activation required each quarter); 5% cash back on travel purchased through Chase Travel; 3% cash back on dining and drugstore purchases; 1% cash back on all other purchases. No foreign transaction fee. Cash back rewards do not expire as long as the account is open, with no minimum to redeem."
     },
     {
       "annual_fee": "$0",
