@@ -74,12 +74,32 @@ def hackernews():
     return hits, err
 
 
+def previous_topics_by_query():
+    """Last-good topics grouped by query, for carry-over when a source fails
+    (e.g. Google News 429). Publishing a shrunken topic set because one
+    query rate-limited is worse than keeping that query's previous topics,
+    clearly flagged carried_over so nobody mistakes them for fresh."""
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    by_query = {}
+    for t in old.get("topics", []):
+        by_query.setdefault(t.get("query", ""), []).append(t)
+    return by_query
+
+
 def main():
     topics, errors, seen = [], [], set()
+    previous = previous_topics_by_query()
     for q in QUERIES:
         items, err = google_news(q)
         if err:
             errors.append(err)
+            carried = [dict(t, carried_over=True) for t in previous.get(q, [])]
+            if carried:
+                errors.append(f"carried over {len(carried)} previous topics for: {q}")
+                items = carried
         for it in items:
             key = it["title"].lower().strip()
             if key not in seen:
@@ -89,6 +109,10 @@ def main():
     hn, err = hackernews()
     if err:
         errors.append(err)
+        carried = [dict(t, carried_over=True) for t in previous.get("finance filter", [])]
+        if carried:
+            errors.append(f"carried over {len(carried)} previous topics for: finance filter")
+            hn = carried
     for it in hn:
         key = it["title"].lower().strip()
         if key not in seen:
