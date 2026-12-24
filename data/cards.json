@@ -10,9 +10,10 @@
       ],
       "id": "chase-sapphire-preferred",
       "issuer": "Chase",
+      "last_verified": "2026-12-24",
       "name": "Chase Sapphire Preferred",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Bonus Ultimate Rewards points on travel and dining; points transfer to airline and hotel partners."
+      "note": "Intro offers change often \u2014 verify current terms on the issuer's site before applying.",
+      "rewards_summary": "5x points on Chase Travel; 3x on gas and EV charging, online grocery purchases (excluding Walmart, Target and wholesale clubs), top streaming services, and vacation homes at brands like Airbnb and Vrbo; 2x on all other travel; 1x on all other purchases. Up to $100 in statement credits each account anniversary year for hotel stays purchased through Chase Travel."
     },
     {
       "annual_fee": "$0",
@@ -73,7 +74,7 @@
       "issuer": "Discover",
       "last_verified": "2026-12-23",
       "name": "Discover it Cash Back",
-      "note": "Intro offers change often — verify current terms on the issuer's site before applying. Discover's disclosure warns some account terms change in January 2027.",
+      "note": "Intro offers change often \u2014 verify current terms on the issuer's site before applying. Discover's disclosure warns some account terms change in January 2027.",
       "rewards_summary": "5% cash back in rotating quarterly categories on up to $1,500 in combined purchases per quarter (activation required, not retroactive), 1% on everything else. New cardholders get an unlimited dollar-for-dollar Cashback Match of all cash back earned in the first year."
     },
     {
@@ -98,9 +99,10 @@
       ],
       "id": "capital-one-venture",
       "issuer": "Capital One",
+      "last_verified": "2026-12-24",
       "name": "Capital One Venture",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "2X miles on every purchase."
+      "note": "Intro offers change often \u2014 verify current terms on the issuer's site before applying.",
+      "rewards_summary": "Unlimited 2X miles on every purchase; 5X miles on hotels, vacation rentals and rental cars booked through Capital One Travel and on Capital One Entertainment purchases. Up to a $120 credit for Global Entry or TSA PreCheck. No foreign transaction fee."
     },
     {
       "annual_fee": "$325",
@@ -320,7 +322,7 @@
       "issuer": "Chase",
       "last_verified": "2026-12-23",
       "name": "Chase Freedom Flex",
-      "note": "Intro offers change often — verify current terms on the issuer's site before applying.",
+      "note": "Intro offers change often \u2014 verify current terms on the issuer's site before applying.",
       "rewards_summary": "Earn 5% cash back on rotating quarterly bonus categories (up to $1,500 in combined purchases per quarter; activation required each quarter); 5% cash back on travel purchased through Chase Travel; 3% cash back on dining and drugstore purchases; 1% cash back on all other purchases. No foreign transaction fee. Cash back rewards do not expire as long as the account is open, with no minimum to redeem."
     },
     {
