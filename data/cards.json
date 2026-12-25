@@ -82,13 +82,19 @@
       "best_for": [
         "cash back",
         "no annual fee",
-        "groceries"
+        "groceries",
+        "online retail"
       ],
       "id": "amex-blue-cash-everyday",
       "issuer": "American Express",
+      "last_verified": "2026-12-25",
       "name": "Amex Blue Cash Everyday",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "3% back at U.S. supermarkets and on U.S. online retail purchases, 1% on everything else."
+      "note": "The no-fee side of the grocery trade: 3% at U.S. supermarkets (superstores, convenience stores, warehouse clubs and meal-kit delivery services excluded) plus 3% on U.S. online retail, which Blue Cash Preferred does not bonus. Preferred's extra 3% on groceries only beats this card once qualifying supermarket spend clears about $264/mo. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/blue-cash-groceries.html.",
+      "rewards_summary": "3% cash back at U.S. supermarkets, on U.S. online retail purchases, and on gas at U.S. gas stations \u2014 each on up to $6,000/yr in purchases, then 1% \u2014 and 1% on other purchases, earned as Reward Dollars. $84 Disney Streaming Credit (up to $7/mo, enrollment required). No annual fee.",
+      "sources": [
+        "americanexpress.com, 'Blue Cash Preferred vs. Blue Cash Everyday' comparison page (last updated Oct 29, 2026; verified Dec 25, 2026): $0 annual fee; 3% U.S. supermarkets, 3% U.S. online retail, 3% gas at U.S. gas stations, each up to $6,000/yr then 1%; $84 Disney Streaming Credit up to $7/mo with enrollment; 1% elsewhere; $200 welcome offer after $2,000 in first 6 months",
+        "americanexpress.com Blue Cash Everyday cardmember agreement, as of 09/30/2026 (verified Dec 25, 2026: supermarket, online-retail and gas-station category definitions and exclusions)"
+      ]
     },
     {
       "annual_fee": "$95",
@@ -128,14 +134,13 @@
       ],
       "id": "amex-blue-cash-preferred",
       "issuer": "American Express",
-      "last_verified": "2026-10-07",
+      "last_verified": "2026-12-25",
       "name": "Amex Blue Cash Preferred",
-      "note": "Verify current terms on the issuer's site before applying. Intro offers omitted as they change often.",
-      "rewards_summary": "6% back at U.S. supermarkets on up to $6,000/year in purchases (then 1%), 6% on select U.S. streaming, 3% at U.S. gas stations and on transit, 1% elsewhere. Cash back earned as Reward Dollars.",
+      "note": "Grocery break-even vs Blue Cash Everyday: the extra 3% at U.S. supermarkets covers the $95 fee at about $3,167/yr (roughly $264/mo) of qualifying supermarket spend; below that, or with heavy U.S. online retail (3% on Everyday, 1% here), the no-fee Everyday wins. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/blue-cash-groceries.html.",
+      "rewards_summary": "6% cash back at U.S. supermarkets on up to $6,000/yr in purchases (then 1%; superstores, convenience stores, warehouse clubs and meal-kit delivery services are not considered supermarkets), 6% on select U.S. streaming subscriptions, 3% on gas at U.S. gas stations and 3% on transit, 1% on other purchases, earned as Reward Dollars. $120 Disney Streaming Credit (up to $10/mo, enrollment required).",
       "sources": [
-        "fool.com (Blue Cash Preferred review, Sep 2026)",
-        "bestmoney.com (review, Sep 2026)",
-        "americanexpress.com card page via CardWise audit 2026-09-20"
+        "americanexpress.com, 'Blue Cash Preferred vs. Blue Cash Everyday' comparison page (last updated Oct 29, 2026; verified Dec 25, 2026): $0 introductory annual fee first year then $95; 6% U.S. supermarkets up to $6,000/yr then 1%; 6% select U.S. streaming; $120 Disney Streaming Credit up to $10/mo with enrollment; 3% gas at U.S. gas stations; 3% transit; 1% elsewhere; $250 welcome offer after $3,000 in first 6 months",
+        "americanexpress.com cardmember agreement terms (verified Dec 25, 2026: superstores, convenience stores, warehouse clubs and meal-kit delivery services are not considered supermarkets)"
       ]
     },
     {
