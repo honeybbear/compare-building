@@ -59,9 +59,14 @@
       ],
       "id": "chase-freedom-unlimited",
       "issuer": "Chase",
+      "last_verified": "2026-12-26",
       "name": "Chase Freedom Unlimited",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "1.5% cash back on all purchases."
+      "note": "The dining-and-drugstores version of the flat 1.5% card: it beats the Capital One Quicksilver by 1.5 points in those two categories, but its 3% foreign transaction fee makes foreign purchases a net loss where Quicksilver charges no such fee. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/flat-1-5-percent-cash-back.html.",
+      "rewards_summary": "Unlimited 1.5% cash back on all other purchases; 3% on dining (including takeout and eligible delivery services) and drugstore purchases; 5% on travel purchased through Chase Travel. No annual fee; 3% foreign transaction fee. 0% intro APR for 15 months on purchases and balance transfers. Cash back rewards do not expire as long as the account is open, with no minimum to redeem.",
+      "sources": [
+        "creditcards.chase.com (Chase Freedom Unlimited product page, verified Dec 26, 2026: $0 annual fee, $200 bonus after $500 in purchases in first 3 months, 3% on dining and drugstores, 5% on travel purchased through Chase Travel, 1.5% on all other purchases, 0% intro APR 15 months on purchases and balance transfers, rewards do not expire while account is open, no minimum to redeem)",
+        "sites.chase.com (Freedom Unlimited pricing and terms, verified Dec 26, 2026, stated accurate as of Dec 15, 2026: annual membership fee none, foreign transactions 3%, balance-transfer intro fee $5 or 3% within 60 days then $5 or 5%, post-intro APR 18.74%-28.24% variable)"
+      ]
     },
     {
       "annual_fee": "$0",
@@ -221,9 +226,13 @@
       ],
       "id": "capital-one-quicksilver",
       "issuer": "Capital One",
+      "last_verified": "2026-12-26",
       "name": "Capital One Quicksilver",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Unlimited 1.5% cash back on every purchase; 5% on hotels, vacation rentals, and rental cars booked through Capital One Travel. No foreign transaction fees."
+      "note": "The travel-safe version of the flat 1.5% card: no dining or drugstore bonus like the Chase Freedom Unlimited's 3%, but no foreign transaction fee either, so it wins every foreign-currency dollar. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/flat-1-5-percent-cash-back.html.",
+      "rewards_summary": "Unlimited 1.5% cash back on every purchase, every day; 5% cash back on hotels and rental cars booked through Capital One Travel. No annual fee and no foreign transaction fees. 0% intro APR for 15 months on purchases and balance transfers, then 18.99%-28.99% variable. Rewards do not expire for the life of the account and cash back can be redeemed for any amount.",
+      "sources": [
+        "capitalone.com (Quicksilver Rewards page, verified Dec 26, 2026: $0 annual fee, no foreign transaction fees, unlimited 1.5% cash back on every purchase, 5% on hotels and rental cars booked through Capital One Travel, $200 cash bonus after $500 in purchases within 3 months, 0% intro APR 15 months on purchases and balance transfers then 18.99%-28.99% variable, transfer fee 3% within first 15 months then 4% on promotional-APR balances, rewards do not expire for the life of the account)"
+      ]
     },
     {
       "annual_fee": "$0",
