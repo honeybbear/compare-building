@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T14:45:08Z",
+  "fetched_at": "2026-12-28T15:52:53Z",
   "sources": [
     "Google News RSS",
     "Hacker News API"
@@ -34,17 +34,17 @@
       "query": "best credit cards 2026"
     },
     {
-      "title": "Best Business Credit Cards of December 2026 - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPSkllcDVNbFN1VzVxeUhmLWE5LThmb1dPU2J4UE4xTVVBZTFNTlFDRERtOW96WWU3S0toaVdFTmh6d3NPR1YtejlScTZMNjRGWG01dHpwTzFlXzU1SGtGMG4zbw?oc=5",
-      "source": "NerdWallet",
-      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "query": "best credit cards 2026"
-    },
-    {
       "title": "Best 0% APR Credit Cards of December 2026 - WSJ",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckdUQVdJMUFocVRUVGZIRXJybmVzaGdWV0JCdUc3UjZlSHRHOFh3MTZHTWFPZWFyU0Q2Rm41VjRxT0U1SFRXMVU1VGNGcDItR01DNU4tZ1pmRlFyT0VWV0Q3SmtPQnI5UHBkYlJ3eVE1T250Q085SDc0UU5EOU5ZbmJYWQ?oc=5",
       "source": "WSJ",
       "published": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "query": "best credit cards 2026"
+    },
+    {
+      "title": "Best Business Credit Cards of December 2026 - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPSkllcDVNbFN1VzVxeUhmLWE5LThmb1dPU2J4UE4xTVVBZTFNTlFDRERtOW96WWU3S0toaVdFTmh6d3NPR1YtejlScTZMNjRGWG01dHpwTzFlXzU1SGtGMG4zbw?oc=5",
+      "source": "NerdWallet",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
       "query": "best credit cards 2026"
     },
     {
@@ -115,70 +115,69 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwakdyNDloVlVUckg2RE9qV3VEZ0p6bVl2Tk9iTk5wSmcwNklublhOVTczaUhJRWZKUWhueFJNUmx3cUt4YmNzTzM2cHFHa1pseW1iMklGN29OZ3FRVDYtQ1lHWUM5WGFIaEFR0gFwQVVfeXFMTnZBVGxVaVNPbDlRRDMzaGplYkl4bnl0T0U1aGZabVE2ODNTbWM2czZPbENZaXhfbWJYTXlwNHJfdzlJWnpBVlpmU3IxSXRmemZpakFqV2MxcjJ0RXhWVUlMbXZfTG92c0NnT3VfNG13OA?oc=5",
       "source": "CNBC",
       "published": "Thu, 24 Dec 2026 08:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "query": "best brokerage account"
     },
     {
       "title": "Best Brokers for Beginner Investors: Top Picks for 2026 - NerdWallet",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GQU15RGlFVGZWSWZWSFZTZERxVkZpX3I4c2FLVUtDclpDZFNCRmdaY1djLXRRMXZXcGNnMjJ3OVlCNnBjUmhiUEJkTTZuMlM0QnBLQ1BVZnR6ellwaFZoeUFudlVTTmozcVpiNGFfbHkxc3ktVGM0bkln?oc=5",
       "source": "NerdWallet",
       "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "query": "best brokerage account"
     },
     {
       "title": "6 Best Investment Accounts for Handling Uninvested Cash - Investopedia",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmU0cWQzMUtoVEJieFNpd3RnQjdHYTd5ZjZoSDlGQUtGdTdmOWNSS0JJaF94SjRseUhUalAtS1B5Y3ZLZVNlNmtzV01mWk9aanRpMERzUTNGZV92ckpSUTdIYW5mSFQwSnF2U3o5REdwNTh0YmtEWURHNGlzTDdCOF9Lcmc?oc=5",
       "source": "Investopedia",
       "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "query": "best brokerage account"
     },
     {
       "title": "Best Brokerage Accounts for Beginners: Our Top Picks for 2026 - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdHdsZ2RHNnBrUXJMMDJBcDVDRFduNWl4blVzenF2ZkREZGg2U0hPTUk0eWY5ZE9KQ2c4dXc0UUxZR1Jfb09pejdHbmF5WVlrUVRLS2pkeW9RTHp3S01JVExtY2xhU00wdlB5OEtJUmxlNEczcDVsOEI1bGs2R1RrVmtiVktRZ1Qx?oc=5",
       "source": "The Motley Fool",
       "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "query": "best brokerage account"
     },
     {
       "title": "The Best Online Brokerage for a Retiree Isn't the One Your Kid Uses — Here's Why - money.com",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16Yi1tOHB0RDU5ME4xcC1wbFVVdjFiM3p3bTNWYzFaUFlRQWF1RWVQVENIN1RZUGJwRFFtTEpZU19XbUI0ZERQNk5BeTZBdFBTbHJMNVA4bnN1S0g5cEkxYXVCLWxralp6OEFVWk03RmdBdldN?oc=5",
       "source": "money.com",
       "published": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "query": "best brokerage account"
     },
     {
       "title": "Best UK Online Brokers In 2026 - Forbes",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSNVdUUjltcjZsdTVSSkRrdU5zemdIbkRCY0ZXLTloZVJ3R1dqdXFwUENISjN4QzZyQWtqcWhUZHdkVkhLS3lOYW9qRVkxNmRDM0oycnlteWZsTFhXRlNqdXk2ZDNELVh3clJ1NjI2eHh1SDEw?oc=5",
       "source": "Forbes",
       "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "query": "best brokerage account"
     },
     {
       "title": "Best Brokerage Account Bonuses for 2026: Cash Rewards, Free Stock, and Matches - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2dGRklaNnRKS2hNWHN3MU5NMk9LT0RmSklnSm5odk1uSnAzMlBrSlJQOU1hZkc1SnlKdGpjdk9SaVBjaGhkd1hlZ0lGcnBCOEV0S1Y4WDdERWs0TDlYcm53VVE0WWRaYi1vUzRxeDdsTjF4cVg2LUZKU1cyUXV4WQ?oc=5",
       "source": "The Motley Fool",
       "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "query": "best brokerage account"
     },
     {
-      "title": "Why Fidelity Is the Best Choice for New Investors in 2026 - Investopedia",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40TkxJRzZTMGJ2dHZ2WWNfbHVfZTFVTHJEMWtzbHl4ZklpYWpXUmhxSENqU0hpOTg4VkRWSHZMWnF0SnM5WXZvbUcyRUV6T0RGX0NqNTJka1ZZVmt0djVoWDNNQjRGN214eEFUaVpVLTlFdw?oc=5",
-      "source": "Investopedia",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "query": "best brokerage account",
-      "carried_over": true
+      "title": "7 Best Tax-Efficient ETFs to Buy in 2027 | Investing - U.S. News - Money",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHpEVGZUdDdYVmZ4c240UDVUNXZ6ZF82N3FXYkhfeUc4Q1RfaXBTSDhVdkZwVUt4cHhmVnBLRmxSRjZGYTA3RmFrVGFzdjhXekRnOHVCcEN5dTRFMEFOR0dKeFM2UHBYUW51em9FeGEtaC1XYk1JZ3NUWkxsbmRRSUdIbTU?oc=5",
+      "source": "U.S. News - Money",
+      "published": "Wed, 23 Dec 2026 19:26:00 GMT",
+      "query": "best brokerage account"
     },
     {
       "title": "10 Best Online Brokerages For 2026 - Forbes",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQXRNQXZPbllYWFhtLTR6ZWZMNWZKUkJkYVVJUV94bHQ4ei11eXZVZ2hOYi00cWN4RlRTMGpZbXlQZEZyRlYyNXRzMHVlRHR5ZWFLYmp4QjhnaUthYXZIREhMU2o5VVFTYldvTHFR?oc=5",
       "source": "Forbes",
       "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "query": "best online broker 2026"
+    },
+    {
+      "title": "Why Fidelity Is the Best Choice for New Investors in 2026 - Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40TkxJRzZTMGJ2dHZ2WWNfbHVfZTFVTHJEMWtzbHl4ZklpYWpXUmhxSENqU0hpOTg4VkRWSHZMWnF0SnM5WXZvbUcyRUV6T0RGX0NqNTJka1ZZVmt0djVoWDNNQjRGN214eEFUaVpVLTlFdw?oc=5",
+      "source": "Investopedia",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
       "query": "best online broker 2026"
     },
     {
@@ -210,8 +209,5 @@
       "query": "best online broker 2026"
     }
   ],
-  "errors": [
-    "fetch failed: best brokerage account",
-    "carried over 8 previous topics for: best brokerage account"
-  ]
+  "errors": []
 }
