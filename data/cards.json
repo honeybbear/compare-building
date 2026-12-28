@@ -110,7 +110,7 @@
       ],
       "id": "capital-one-venture",
       "issuer": "Capital One",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-28",
       "name": "Capital One Venture",
       "note": "Intro offers change often \u2014 verify current terms on the issuer's site before applying.",
       "rewards_summary": "Unlimited 2X miles on every purchase; 5X miles on hotels, vacation rentals and rental cars booked through Capital One Travel and on Capital One Entertainment purchases. Up to a $120 credit for Global Entry or TSA PreCheck. No foreign transaction fee."
@@ -399,10 +399,10 @@
       ],
       "id": "capital-one-ventureone",
       "issuer": "Capital One",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-28",
       "name": "Capital One VentureOne Rewards",
       "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Earn unlimited 1.25X miles on every purchase; 5X miles on hotels, vacation rentals, and rental cars booked through Capital One Travel; no foreign transaction fees; miles transfer to airline and hotel partners."
+      "rewards_summary": "Earn unlimited 1.25X miles on every purchase; 5X miles on hotels, vacation rentals, rental cars and activities booked through Capital One Travel and on Capital One Entertainment purchases; no foreign transaction fees; miles transfer to airline and hotel partners."
     },
     {
       "annual_fee": "$95",
