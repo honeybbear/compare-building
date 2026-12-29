@@ -183,10 +183,13 @@
       ],
       "id": "citi-custom-cash",
       "issuer": "Citi",
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-29",
       "name": "Citi Custom Cash Card",
-      "note": "Intro offers omitted as too volatile \u2014 verify current terms on the issuer's site before applying. The 5% only applies to one category per cycle, capped at $500 in spend.",
-      "rewards_summary": "5% cash back on purchases in your top eligible spend category each billing cycle (up to the first $500 spent, then 1%); 1% cash back on all other purchases. No categories to pick or activate \u2014 the card adjusts automatically. Earns ThankYou points."
+      "note": "CLOSED to new applicants: Citi states it is no longer accepting applications for this card as of May 28, 2026; existing cardmembers are not impacted. Kept in the catalog for existing holders only \u2014 do not apply. The 5% applies to one top eligible category per cycle, capped at $500 in spend.",
+      "rewards_summary": "5% cash back on purchases in your top eligible spend category each billing cycle (up to the first $500 spent, then 1%); 1% cash back on all other purchases. No categories to pick or activate \u2014 the card adjusts automatically. Earns ThankYou points.",
+      "sources": [
+        "citi.com (Citi Custom Cash Card page, verified Dec 29, 2026: no longer accepting applications as of May 28, 2026; existing cardmembers not impacted)"
+      ]
     },
     {
       "annual_fee": "$0",
@@ -352,10 +355,14 @@
       ],
       "id": "wells-fargo-autograph",
       "issuer": "Wells Fargo",
-      "last_verified": "2026-10-22",
+      "last_verified": "2026-12-29",
       "name": "Wells Fargo Autograph Card",
-      "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Earn unlimited 3X points on restaurants, travel, gas stations, transit, popular streaming services, and phone plans; 1X points on all other purchases. No foreign transaction fees."
+      "note": "Unlimited 3X across restaurants, travel, gas, transit, streaming and phone plans with no foreign transaction fee; groceries earn only 1X. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/autograph-vs-altitude-go.html.",
+      "rewards_summary": "Earn unlimited 3X points on restaurants, travel, gas stations, transit, popular streaming services, and phone plans; 1X points on all other purchases. No foreign transaction fees.",
+      "sources": [
+        "creditcards.wellsfargo.com (Autograph Card page, verified Dec 29, 2026: 20,000 bonus points after $1,000 in purchases in first 3 months, 3X on restaurants/travel/gas and transit/streaming and phone plans, 1X other purchases, no foreign transaction fee, 0% intro APR 12 months on purchases then 18.99%/24.99%/28.99% variable)",
+        "wellsfargo.com (Autograph terms, verified Dec 29, 2026: annual fee none, rates correct as of December 2026)"
+      ]
     },
     {
       "annual_fee": "$0",
@@ -384,10 +391,13 @@
       ],
       "id": "us-bank-altitude-go",
       "issuer": "U.S. Bank",
-      "last_verified": "2026-10-24",
+      "last_verified": "2026-12-29",
       "name": "U.S. Bank Altitude Go Visa Signature",
-      "note": "Intro offers omitted as they change often; verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Earn 4X points on dining, takeout, and restaurant delivery on the first $2,000 each quarter; 2X points at grocery stores, gas stations, EV charging stations, and on streaming services; 1X point on all other eligible purchases; $15 annual streaming credit."
+      "note": "4X dining is capped at the first $2,000 per quarter (then 1X), so heavy restaurant spenders average below 3X past $3,000/quarter; 2X groceries/gas/streaming and a $15 streaming credit after 11 consecutive months of eligible streaming purchases. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/autograph-vs-altitude-go.html.",
+      "rewards_summary": "Earn 4X points on dining, takeout, and restaurant delivery on the first $2,000 each quarter; 2X points at grocery stores, gas stations, EV charging stations, and on streaming services; 1X point on all other eligible purchases; $15 annual streaming credit.",
+      "sources": [
+        "usbank.com (Altitude Go Visa Signature page, verified Dec 29, 2026: 20,000 bonus points after $1,000 in eligible net purchases within 90 days, 4X dining/takeout/delivery on first $2,000 each quarter then 1X, 2X grocery stores/gas and EV charging/streaming with supercenter and wholesale-club exclusions, $15 streaming credit after 11 consecutive months, 0% intro APR first 15 billing cycles on purchases and balance transfers within 60 days with 5% transfer fee)"
+      ]
     },
     {
       "annual_fee": "$0",
