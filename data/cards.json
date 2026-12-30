@@ -215,10 +215,13 @@
       ],
       "id": "bofa-customized-cash",
       "issuer": "Bank of America",
-      "last_verified": "2026-10-14",
+      "last_verified": "2026-12-30",
       "name": "Bank of America Customized Cash Rewards",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "3% back in one category you choose each month (gas/EV charging, online shopping, dining, travel, drug stores, or home improvement); 2% at grocery stores and wholesale clubs; 1% on everything else. 3%/2% tiers capped at $2,500 in combined quarterly spending."
+      "note": "3% in one category you choose (6% in the first year with the offer shown Dec 30, 2026) plus automatic 2% at grocery stores and wholesale clubs, sharing a combined $2,500 quarterly cap before dropping to 1% \u2014 grocery spending eats the same cap as the 3% category. Choice category stays until changed, at most once a month. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/cash-plus-vs-customized-cash.html.",
+      "rewards_summary": "3% cash back in one category you choose (gas/EV charging, online shopping including cable/internet/phone plans/streaming, dining, travel, drug stores/pharmacies, or home improvement/furnishings), 6% in the first year with the offer shown Dec 30, 2026; automatic 2% at grocery stores and wholesale clubs; 3%/2% tiers capped at $2,500 in combined quarterly purchases, then 1%; unlimited 1% on all other purchases. No annual fee.",
+      "sources": [
+        "bankofamerica.com (Customized Cash Rewards page, verified Dec 30, 2026: no annual fee, 6% choice-category cash back for the first year described as 3% plus 3% first-year bonus then 3%, automatic 2% at grocery stores and wholesale clubs, first $2,500 combined per quarter then 1%, $200 online bonus after $1,000 in purchases in first 90 days, 0% intro APR first 15 billing cycles on purchases and balance transfers within 60 days then 17.74% to 27.74% variable, 3% intro balance-transfer fee then 5%)"
+      ]
     },
     {
       "annual_fee": "$0",
@@ -246,9 +249,14 @@
       ],
       "id": "us-bank-cash-plus",
       "issuer": "U.S. Bank",
+      "last_verified": "2026-12-30",
       "name": "U.S. Bank Cash+ Visa Signature",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "Earn 5% cash back on two categories you choose each quarter (first $2,000 in combined purchases per quarter; quarterly enrollment required), 2% on one everyday category such as gas/EV charging, grocery, or restaurants, and 1% on everything else. 5% also on prepaid travel booked through the U.S. Bank Rewards Center."
+      "note": "5% in two categories you choose each quarter (utilities, cell phone, streaming, fast food and more) on the first $2,000 combined per quarter, then 1%; you must re-enroll every quarter or everything earns 1%. Uncapped 2% in one chosen everyday category, but grocery/gas at supercenters and wholesale clubs earn only 1%. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/cash-plus-vs-customized-cash.html.",
+      "rewards_summary": "5% cash back in two categories you choose each quarter on the first $2,000 in combined purchases, then 1%; 2% in one everyday category you choose (grocery stores/grocery delivery, restaurants, or gas/EV charging, excluding supercenters and wholesale clubs) with no limit stated; 5% on prepaid air, hotel and car reservations booked directly in the U.S. Bank Travel Center; 1% on all other purchases. No annual fee; 3% foreign transaction fee.",
+      "sources": [
+        "usbank.com (Cash+ Visa Signature page, verified Dec 30, 2026: $200 bonus after $1,000 in eligible net purchases within 90 days, 5% on two chosen categories on first $2,000 per quarter then 1%, 2% on one chosen everyday category, 5% on prepaid Travel Center reservations, quarterly enrollment required or 1% maximum, rewards expire 36 months after cycle earned)",
+        "applications.usbank.com (Cash+ terms and conditions, verified Dec 30, 2026, accurate as of 12/2026: annual membership fee none, 0% intro APR first 15 billing cycles on purchases and balance transfers within 60 days then 18.24% to 28.49% variable, balance-transfer fee 5% with $5 minimum, foreign transaction fee 3%)"
+      ]
     },
     {
       "annual_fee": "$0",
