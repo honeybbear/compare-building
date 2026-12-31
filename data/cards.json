@@ -200,9 +200,13 @@
       ],
       "id": "capital-one-savor",
       "issuer": "Capital One",
+      "last_verified": "2026-12-31",
       "name": "Capital One Savor",
-      "note": "Verify current terms on the issuer's site before applying.",
-      "rewards_summary": "3% back on dining, groceries (excluding superstores), entertainment, and popular streaming services; 5% on hotels and rental cars booked through Capital One Travel; 8% on Capital One Entertainment purchases; 1% on all other purchases. No foreign transaction fees."
+      "note": "Unlimited 3% at grocery stores (superstores like Walmart and Target excluded), on dining, entertainment and popular streaming, plus 8% on Capital One Entertainment and 5% on hotels, vacation rentals and rental cars through Capital One Travel; no annual or foreign transaction fee. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/savor-vs-autograph.html.",
+      "rewards_summary": "Unlimited 3% cash back at grocery stores (excluding superstores like Walmart and Target), on dining, entertainment and popular streaming services; 8% on Capital One Entertainment purchases; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel; 1% on all other purchases. No annual fee; no foreign transaction fees.",
+      "sources": [
+        "capitalone.com (Savor page, verified Dec 31, 2026: $200 cash bonus after $500 in purchases within first 3 months, $0 annual fee, no hidden or foreign transaction fees, unlimited 3% at grocery stores/on dining/entertainment/popular streaming, 8% Capital One Entertainment, 5% hotels/vacation rentals/rental cars through Capital One Travel, 1% other purchases, 0% intro APR 12 months on purchases and balance transfers then 18.99%-28.99% variable, rewards do not expire for life of account)"
+      ]
     },
     {
       "annual_fee": "$0",
@@ -363,13 +367,13 @@
       ],
       "id": "wells-fargo-autograph",
       "issuer": "Wells Fargo",
-      "last_verified": "2026-12-29",
+      "last_verified": "2026-12-31",
       "name": "Wells Fargo Autograph Card",
-      "note": "Unlimited 3X across restaurants, travel, gas, transit, streaming and phone plans with no foreign transaction fee; groceries earn only 1X. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/autograph-vs-altitude-go.html.",
+      "note": "Unlimited 3X across restaurants, travel, gas, transit, streaming and phone plans with no foreign transaction fee; groceries earn only 1X. Points worth 1 cent each as cash per Wells Fargo's own welcome-offer framing, and transferable to select loyalty programs. Intro offers change often; verify current terms on the issuer's site before applying. Compared in articles/autograph-vs-altitude-go.html and articles/savor-vs-autograph.html.",
       "rewards_summary": "Earn unlimited 3X points on restaurants, travel, gas stations, transit, popular streaming services, and phone plans; 1X points on all other purchases. No foreign transaction fees.",
       "sources": [
-        "creditcards.wellsfargo.com (Autograph Card page, verified Dec 29, 2026: 20,000 bonus points after $1,000 in purchases in first 3 months, 3X on restaurants/travel/gas and transit/streaming and phone plans, 1X other purchases, no foreign transaction fee, 0% intro APR 12 months on purchases then 18.99%/24.99%/28.99% variable)",
-        "wellsfargo.com (Autograph terms, verified Dec 29, 2026: annual fee none, rates correct as of December 2026)"
+        "creditcards.wellsfargo.com (Autograph Card page, verified Dec 31, 2026: 20,000 bonus points after $1,000 in purchases in first 3 months stated as $200 cash redemption value, unlimited 3X on restaurants/travel/gas stations and EV charging/transit/popular streaming services/phone plans, 1X other purchases, no foreign transaction fee, 0% intro APR 12 months on purchases then 18.99%/24.99%/28.99% variable, cellular telephone protection up to $600 with $25 deductible, points transferable to select travel loyalty programs)",
+        "wellsfargo.com (Autograph terms, verified Dec 31, 2026: annual fee none, rates correct as of December 2026)"
       ]
     },
     {
